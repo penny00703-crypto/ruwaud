@@ -1,0 +1,394 @@
+{
+  "book": "We Can 3",
+  "unit": 2,
+  "lesson": 10,
+  "unitLesson": 4,
+  "type": "Solve the animal clues",
+  "words": [
+    {
+      "id": "m-0565e3bdac52",
+      "word": "eel",
+      "ipa": "/iːl/",
+      "ar": "ثعبان البحر",
+      "example": "An eel is slippery.",
+      "exampleAr": "ثعبان البحر زلق.",
+      "image": "eel",
+      "alt": "eel"
+    },
+    {
+      "id": "m-b91b61fb069d",
+      "word": "slippery",
+      "ipa": "/ˈslɪp.ɚ.i/",
+      "ar": "زلق",
+      "example": "As slippery as an eel.",
+      "exampleAr": "زلق مثل ثعبان البحر.",
+      "image": "eel",
+      "alt": "slippery"
+    },
+    {
+      "id": "m-0903a14b7065",
+      "word": "seagull",
+      "ipa": "/ˈsiː.ɡʌl/",
+      "ar": "نورس",
+      "example": "A seagull is noisy.",
+      "exampleAr": "النورس صاخب.",
+      "image": "seagull",
+      "alt": "seagull"
+    },
+    {
+      "id": "m-e570e577ed48",
+      "word": "noisy",
+      "ipa": "/ˈnɔɪ.zi/",
+      "ar": "صاخب",
+      "example": "As noisy as a seagull.",
+      "exampleAr": "صاخب مثل النورس.",
+      "image": "seagull",
+      "alt": "noisy"
+    }
+  ],
+  "reviewWords": [
+    "m-0565e3bdac52",
+    "m-b91b61fb069d",
+    "m-0903a14b7065",
+    "m-e570e577ed48"
+  ],
+  "pages": [
+    {
+      "title": "هل أنت مستعد؟",
+      "html": "<div class=\"prep-grid\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"13\" rx=\"3\"/><path d=\"M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الميكروفون</h2><p lang=\"ar\" dir=\"rtl\">تكلّم: هل يسمعك المعلّم؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"5\" width=\"14\" height=\"14\" rx=\"3\"/><path d=\"m16 10 6-4v12l-6-4\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">هل يراك المعلّم بوضوح؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8 16a6 6 0 0 1 8 0\"/><circle cx=\"12\" cy=\"20\" r=\"1\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">هل ترى وتسمع بوضوح؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 3h11v18H4zM18 4l3 2-8 12-4 2 1-4z\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك.</p></div></div><div class=\"prep-sound\"><div class=\"audio-line\"><p>Hello! Can you hear me?</p><button class=\"audio-icon\" data-audio=\"check\" aria-label=\"Play model\" title=\"Play model\">▶</button></div></div>"
+    },
+    {
+      "title": "Describe it without the name",
+      "ar": "قل صفة ودع معلّمك يخمّن. لا تقل الاسم بعد.",
+      "type": "rounds",
+      "rounds": [
+        {
+          "prompt": "Choose one animal.",
+          "facts": "<div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/whale.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/shark.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seal.png\" alt=\"Learning picture\"><figcaption>3</figcaption></figure></div>",
+          "model": "It is big.",
+          "modelAr": "هذا مثال؛ لا تقل اسم الحيوان حتى يخمّن معلّمك.",
+          "audio": "m-eb8eda604a88"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Meet two new animals",
+      "ids": [
+        "m-0565e3bdac52",
+        "m-0903a14b7065"
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Add two useful descriptions",
+      "ids": [
+        "m-b91b61fb069d",
+        "m-e570e577ed48"
+      ]
+    },
+    {
+      "title": "Use as … as",
+      "ar": "نستخدم as … as للتشبيه بصفة. اقرأ الصفة بين الكلمتين.",
+      "html": "<div class=\"unit-columns\"><div class=\"visual-panel\"><img class=\"unit-picture\" src=\"assets/images/dolphin.png\" alt=\"Learning picture\"></div><div class=\"content-panel\"><div class=\"audio-line\"><p dir=\"ltr\">As fast as a dolphin.</p><button class=\"audio-icon\" data-audio=\"m-97a85e610820\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">سريع مثل الدلفين.</p><div class=\"audio-line\"><p dir=\"ltr\">It is as fast as a dolphin.</p><button class=\"audio-icon\" data-audio=\"m-a70b58994edf\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">إنه سريع مثل الدلفين.</p></div></div>",
+      "v2": true
+    },
+    {
+      "title": "Read four lines. Point to the picture.",
+      "ar": "اقرأ كل سطر ثم أشر إلى الحيوان. يمكن الإشارة بالكلام أو على الشاشة.",
+      "html": "<div class=\"chant\"><div class=\"audio-line\"><p dir=\"ltr\">As slippery as an eel.</p><button class=\"audio-icon\" data-audio=\"m-757775a4015f\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As fat as a walrus.</p><button class=\"audio-icon\" data-audio=\"m-b523404f54ca\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As big as a whale.</p><button class=\"audio-icon\" data-audio=\"m-c655b0875e55\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As fast as a dolphin.</p><button class=\"audio-icon\" data-audio=\"m-97a85e610820\" aria-label=\"Play model\">▶</button></div></div><div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/eel.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/walrus.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/whale.png\" alt=\"Learning picture\"><figcaption>3</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/dolphin.png\" alt=\"Learning picture\"><figcaption>4</figcaption></figure></div>",
+      "v2": true
+    },
+    {
+      "title": "Read four more. Add a gesture.",
+      "ar": "اقرأ. يمكنك تمثيل كبير أو بطيء بيديك وأنت جالس.",
+      "html": "<div class=\"chant\"><div class=\"audio-line\"><p dir=\"ltr\">As scary as a shark.</p><button class=\"audio-icon\" data-audio=\"m-4d5fa3014a89\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As cute as a baby seal.</p><button class=\"audio-icon\" data-audio=\"m-3d358550557a\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As slow as a seahorse.</p><button class=\"audio-icon\" data-audio=\"m-fe4901754ef6\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">As noisy as a seagull.</p><button class=\"audio-icon\" data-audio=\"m-56d6f0c8b89f\" aria-label=\"Play model\">▶</button></div></div><div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/shark.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seal.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seahorse.png\" alt=\"Learning picture\"><figcaption>3</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seagull.png\" alt=\"Learning picture\"><figcaption>4</figcaption></figure></div>",
+      "v2": true
+    },
+    {
+      "title": "Find the evidence in the words",
+      "ar": "لا تعتمد على الصورة وحدها. ابحث عن صفتين تدلان على الحيوان.",
+      "html": "<div class=\"text-strip\">It is very quiet and as slow as a snail.</div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">quiet = هادئ. snail = حلزون. ابحث عن quiet وslow، ثم قارن الاختيارات.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p dir=\"ltr\">It is a turtle. The clues are quiet and slow.</p><button class=\"audio-icon\" data-audio=\"m-6c8e553354fa\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">استعن بالنموذج، ثم أخفه وحاول مرة أخرى.</p></div></div>",
+      "v2": true
+    },
+    {
+      "title": "Read clue 1. Find the animal.",
+      "ar": "اقرأ ثم اختر. قل كلمتين من النص تدعمان اختيارك.",
+      "html": "<div class=\"text-strip\">It is as white as snow and as strong as a lion.</div>{{questions}}",
+      "v2": true,
+      "questions": [
+        {
+          "id": "l10-read0",
+          "prompt": "Which animal fits both clues?",
+          "options": [
+            "polar-bear.png",
+            "turtle.png",
+            "horse.png"
+          ],
+          "answer": 0,
+          "hint": "white as snow / strong as a lion",
+          "hintAr": "أبيض كالثلج وقوي كالأسد.",
+          "images": true
+        }
+      ]
+    },
+    {
+      "title": "Read clue 2. Find the animal.",
+      "ar": "اقرأ ثم اختر. قل كلمتين من النص تدعمان اختيارك.",
+      "html": "<div class=\"text-strip\">It is as scary as a tiger and as quiet as a fish.</div>{{questions}}",
+      "v2": true,
+      "questions": [
+        {
+          "id": "l10-read1",
+          "prompt": "Which animal fits both clues?",
+          "options": [
+            "mouse-photo.png",
+            "horse.png",
+            "crocodile.png"
+          ],
+          "answer": 2,
+          "hint": "scary as a tiger / quiet as a fish",
+          "hintAr": "مخيف كالنمر وهادئ كالسمكة.",
+          "images": true
+        }
+      ]
+    },
+    {
+      "title": "Read clue 3. Find the animal.",
+      "ar": "اقرأ ثم اختر. قل كلمتين من النص تدعمان اختيارك.",
+      "html": "<div class=\"text-strip\">It’s beautiful and as fast as the wind.</div>{{questions}}",
+      "v2": true,
+      "questions": [
+        {
+          "id": "l10-read2",
+          "prompt": "Which animal fits both clues?",
+          "options": [
+            "turtle.png",
+            "mouse-photo.png",
+            "horse.png"
+          ],
+          "answer": 2,
+          "hint": "beautiful / fast as the wind",
+          "hintAr": "جميل وسريع كالريح.",
+          "images": true
+        }
+      ]
+    },
+    {
+      "title": "Read clue 4. Find the animal.",
+      "ar": "اقرأ ثم اختر. قل كلمتين من النص تدعمان اختيارك.",
+      "html": "<div class=\"text-strip\">It is very quiet and as slow as a snail.</div>{{questions}}",
+      "v2": true,
+      "questions": [
+        {
+          "id": "l10-read3",
+          "prompt": "Which animal fits both clues?",
+          "options": [
+            "horse.png",
+            "polar-bear.png",
+            "turtle.png"
+          ],
+          "answer": 2,
+          "hint": "quiet / slow as a snail",
+          "hintAr": "هادئ وبطيء كالحلزون.",
+          "images": true
+        }
+      ]
+    },
+    {
+      "title": "Read clue 5. Find the animal.",
+      "ar": "اقرأ ثم اختر. قل كلمتين من النص تدعمان اختيارك.",
+      "html": "<div class=\"text-strip\">It is smaller than a cat and as gray as an elephant.</div>{{questions}}",
+      "v2": true,
+      "questions": [
+        {
+          "id": "l10-read4",
+          "prompt": "Which animal fits both clues?",
+          "options": [
+            "polar-bear.png",
+            "mouse-photo.png",
+            "crocodile.png"
+          ],
+          "answer": 1,
+          "hint": "smaller than a cat / gray",
+          "hintAr": "أصغر من القطة ورمادي كالفيل.",
+          "images": true
+        }
+      ]
+    },
+    {
+      "title": "Now you give the clues",
+      "ar": "اختر حيوانًا واذكر دليلين. معلّمك يخمّن الاسم.",
+      "type": "rounds",
+      "rounds": [
+        {
+          "prompt": "Do not say the animal name.",
+          "facts": "<div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/whale.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seahorse.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/seagull.png\" alt=\"Learning picture\"><figcaption>3</figcaption></figure></div>",
+          "model": "It is big. It lives in the sea.",
+          "modelAr": "لا تقل الاسم. يمكنك اختيار حيوان آخر وتغيير الأدلة.",
+          "audio": "m-94bcc7314a2b"
+        }
+      ]
+    },
+    {
+      "title": "Repair a clue that is too wide",
+      "ar": "“It is big” قد تصف أكثر من حيوان. أضف دليلًا مختلفًا.",
+      "html": "<div class=\"unit-columns\"><div class=\"visual-panel\"><div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/whale.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/walrus.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure></div></div><div class=\"content-panel\"><div class=\"audio-line\"><p dir=\"ltr\">It is big.</p><button class=\"audio-icon\" data-audio=\"m-eb8eda604a88\" aria-label=\"Play model\">▶</button></div><div class=\"audio-line\"><p dir=\"ltr\">It has two long tusks.</p><button class=\"audio-icon\" data-audio=\"m-94f9b29f753b\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">الدليل الثاني يساعدنا على معرفة الفظّ. tusks = نابان طويلان.</p></div></div>",
+      "v2": true
+    },
+    {
+      "title": "Write your own mystery card",
+      "ar": "اكتب دليلين عن حيوان. لا تكتب الاسم في المقدمة.",
+      "html": "<div class=\"unit-columns\"><div class=\"visual-panel\"><div class=\"paper-lines\"><p>It is as ______ as ______.</p><p>It has / It is __________.</p><p>Answer on the back: ______</p></div></div><div class=\"content-panel\"><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p dir=\"ltr\">It is as slow as a snail. It has a hard shell.</p><button class=\"audio-icon\" data-audio=\"m-cc017ceb7b2c\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">هذا مثال عن السلحفاة. يمكنك اختيار حيوان آخر.</p></div></div></div></div>",
+      "v2": true
+    },
+    {
+      "title": "Change the animal. Try again.",
+      "ar": "اختر حيوانًا آخر. صحح دليلًا واحدًا ثم اقرأ من جديد.",
+      "type": "rounds",
+      "rounds": [
+        {
+          "prompt": "Give two different clues.",
+          "facts": "<div class=\"animal-gallery\"><figure><img class=\"unit-picture\" src=\"assets/images/horse.png\" alt=\"Learning picture\"><figcaption>1</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/polar-bear.png\" alt=\"Learning picture\"><figcaption>2</figcaption></figure><figure><img class=\"unit-picture\" src=\"assets/images/mouse-photo.png\" alt=\"Learning picture\"><figcaption>3</figcaption></figure></div>",
+          "model": "It is as white as snow. It is as strong as a lion.",
+          "modelAr": "هذا نموذج. أخفه وحاول ثانية.",
+          "audio": "m-496423e5c7d6"
+        }
+      ]
+    },
+    {
+      "title": "Read your card. Let me guess.",
+      "ar": "اقرأ بطاقتك لمعلّمك. إذا لم يعرف، أضف دليلًا أوضح.",
+      "html": "<div class=\"unit-columns\"><div class=\"visual-panel\"><img class=\"unit-picture\" src=\"assets/images/seagull.png\" alt=\"Learning picture\"></div><div class=\"content-panel\"><h2>Two clues → One answer</h2><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p dir=\"ltr\">It is a bird. It is as noisy as a seagull.</p><button class=\"audio-icon\" data-audio=\"m-2ed4a5730958\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">هذا مثال فقط. استخدم بطاقتك أنت.</p></div></div></div></div>",
+      "v2": true
+    },
+    {
+      "title": "Keep exploring",
+      "ar": "راجع في صفحة واحدة: اسمع، وتحدث، واقرأ، واكتب.",
+      "html": "<div class=\"unit-columns\"><div class=\"visual-panel\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g3/unit-2/l4-solve-the-animal-clues/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"display:block;max-width:100%;width:auto;height:auto;max-height:340px;margin:auto\"></a></div><div class=\"content-panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g3/unit-2/l4-solve-the-animal-clues/review/\" target=\"_blank\" rel=\"noopener\">Open your practice ↗</a><p class=\"ar\" lang=\"ar\" dir=\"rtl\">بعض التسجيلات غير متاحة بعد.</p></div></div>",
+      "v2": true
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "l10-r1",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "eel.png",
+          "whale.png",
+          "seagull.png"
+        ],
+        "answer": 2,
+        "hint": "Listen for the animal.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية.",
+        "audio": "m-56d6f0c8b89f",
+        "images": true
+      },
+      {
+        "id": "l10-r2",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "seal.png",
+          "shark.png",
+          "eel.png"
+        ],
+        "answer": 2,
+        "hint": "Listen for the animal.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية.",
+        "audio": "m-757775a4015f",
+        "images": true
+      },
+      {
+        "id": "l10-r3",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "turtle.png",
+          "polar-bear.png",
+          "mouse-photo.png"
+        ],
+        "answer": 1,
+        "hint": "Use both clues.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية.",
+        "audio": "m-d1cd826cadd2",
+        "images": true
+      },
+      {
+        "id": "l10-r4",
+        "prompt": "It is very quiet and as slow as a snail.",
+        "options": [
+          "turtle.png",
+          "polar-bear.png",
+          "horse.png"
+        ],
+        "answer": 0,
+        "hint": "Read the key words again.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية.",
+        "images": true
+      },
+      {
+        "id": "l10-r5",
+        "prompt": "It is smaller than a cat and as gray as an elephant.",
+        "options": [
+          "crocodile.png",
+          "horse.png",
+          "mouse-photo.png"
+        ],
+        "answer": 2,
+        "hint": "Read the key words again.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية.",
+        "images": true
+      },
+      {
+        "id": "l10-r6",
+        "prompt": "Complete: as fast ___ a dolphin",
+        "options": [
+          "as",
+          "is",
+          "than"
+        ],
+        "answer": 0,
+        "hint": "Use as + describing word + as.",
+        "hintAr": "راجع المثال، ثم أخفِ المساعدة وحاول ثانية."
+      }
+    ],
+    "speaking": [
+      {
+        "id": "l10-s1",
+        "prompt": "Say a line about this animal.",
+        "ar": "قل تشبيهًا عن هذا الحيوان.",
+        "model": "As noisy as a seagull.",
+        "modelAr": "أخفِ النموذج وحاول بنفسك.",
+        "audio": "m-56d6f0c8b89f",
+        "image": "seagull"
+      },
+      {
+        "id": "l10-s2",
+        "prompt": "Give two clues about a whale.",
+        "ar": "اذكر دليلين، ولا تقل الاسم.",
+        "model": "It is big. It lives in the sea.",
+        "modelAr": "أخفِ النموذج وحاول بنفسك.",
+        "audio": "m-94bcc7314a2b"
+      },
+      {
+        "id": "l10-s3",
+        "prompt": "Read: as slow as a snail",
+        "ar": "اقرأ العبارة.",
+        "model": "as slow as a snail.",
+        "modelAr": "أخفِ النموذج وحاول بنفسك.",
+        "audio": "m-df82eb8dc74e"
+      }
+    ],
+    "writing": [
+      {
+        "id": "l10-w1",
+        "prompt": "Write two clues. Hide the animal name.",
+        "ar": "اكتب دليلين، واسم الحيوان خلف الورقة. راجع as … as.",
+        "model": "It is as white as snow. It is as strong as a lion.",
+        "modelAr": "اكتب على ورقتك، ثم راجع وصحّح.",
+        "label": "I wrote and checked. · كتبت وراجعت."
+      }
+    ],
+    "resourceHtml": "<article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As slippery as an eel.</p><button class=\"audio-icon\" data-audio=\"m-757775a4015f\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As fat as a walrus.</p><button class=\"audio-icon\" data-audio=\"m-b523404f54ca\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As big as a whale.</p><button class=\"audio-icon\" data-audio=\"m-c655b0875e55\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As fast as a dolphin.</p><button class=\"audio-icon\" data-audio=\"m-97a85e610820\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As scary as a shark.</p><button class=\"audio-icon\" data-audio=\"m-4d5fa3014a89\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As cute as a baby seal.</p><button class=\"audio-icon\" data-audio=\"m-3d358550557a\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As slow as a seahorse.</p><button class=\"audio-icon\" data-audio=\"m-fe4901754ef6\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article><article class=\"resource\"><div class=\"audio-line\"><p dir=\"ltr\">As noisy as a seagull.</p><button class=\"audio-icon\" data-audio=\"m-56d6f0c8b89f\" aria-label=\"Play model\">▶</button></div><p class=\"ar\" lang=\"ar\" dir=\"rtl\">اقرأ، وأشر إلى الحيوان المناسب.</p></article>"
+  }
+}
