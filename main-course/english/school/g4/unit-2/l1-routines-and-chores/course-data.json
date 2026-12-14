@@ -1,0 +1,616 @@
+{
+  "lesson": 9,
+  "unit": 2,
+  "unitLesson": 1,
+  "slug": "l1-routines-and-chores",
+  "title": "Routines and Chores",
+  "type": "Vocabulary",
+  "source": "SB22–23 & 28; WB136–137 & 142. Priority eight chunks; remaining unit vocabulary allocated to L10–L14.",
+  "words": [
+    {
+      "id": "get-up",
+      "word": "get up",
+      "ipa": "/ɡet ʌp/",
+      "ar": "ينهض من السرير",
+      "example": "I get up at six.",
+      "exampleAr": "أنهض من السرير في السادسة.",
+      "image": "get-up",
+      "alt": "A boy getting out of bed with both feet on the floor.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/get-up",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "get-dressed",
+      "word": "get dressed",
+      "ipa": "/ɡet drest/",
+      "ar": "يرتدي ملابسه",
+      "example": "I get dressed for school.",
+      "exampleAr": "أرتدي ملابسي للذهاب إلى المدرسة.",
+      "image": "get-dressed",
+      "alt": "A fully clothed boy putting on his school overshirt.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/dress",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "catch-bus",
+      "word": "catch the bus",
+      "ipa": "/kætʃ ðə bʌs/",
+      "ar": "يستقلّ الحافلة",
+      "example": "I catch the bus to school.",
+      "exampleAr": "أستقلّ الحافلة إلى المدرسة.",
+      "image": "catch-bus",
+      "alt": "A boy about to board a stationary school bus safely.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/catch",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "make-bed",
+      "word": "make the bed",
+      "ipa": "/meɪk ðə bed/",
+      "ar": "يرتّب السرير",
+      "example": "I make the bed in the morning.",
+      "exampleAr": "أرتّب السرير في الصباح.",
+      "image": "make-bed",
+      "alt": "A girl straightening the blanket on her bed.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/bed",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "set-table",
+      "word": "set the table",
+      "ipa": "/set ðə ˈteɪ.bəl/",
+      "ar": "يجهّز مائدة الطعام",
+      "example": "I set the table for dinner.",
+      "exampleAr": "أجهّز مائدة العشاء.",
+      "image": "set-table",
+      "alt": "A boy placing clean dishes on the table before a meal.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/table",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "sweep-floor",
+      "word": "sweep the floor",
+      "ipa": "/swiːp ðə flɔːr/",
+      "ar": "يكنس الأرضية",
+      "example": "I sweep the floor.",
+      "exampleAr": "أكنس الأرضية.",
+      "image": "sweep-floor",
+      "alt": "A girl sweeping crumbs into a dustpan with a broom.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/sweep",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "wash-dishes",
+      "word": "wash the dishes",
+      "ipa": "/wɑːʃ ðə ˈdɪʃ.ɪz/",
+      "ar": "يغسل الأطباق",
+      "example": "I wash the dishes after dinner.",
+      "exampleAr": "أغسل الأطباق بعد العشاء.",
+      "image": "wash-dishes",
+      "alt": "A boy washing a plate with a sponge at the sink.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/dish",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    },
+    {
+      "id": "take-trash",
+      "word": "take out the trash",
+      "ipa": "/teɪk aʊt ðə træʃ/",
+      "ar": "يُخرج القمامة",
+      "example": "I take out the trash.",
+      "exampleAr": "أُخرج القمامة.",
+      "image": "take-trash",
+      "alt": "A girl putting a tied household trash bag into an outdoor bin.",
+      "phonetic_variant": "US",
+      "ipa_source": "https://dictionary.cambridge.org/dictionary/english/trash",
+      "ipa_note": "Pedagogical phrase transcription assembled from headword pronunciation; online dictionary recheck blocked this run."
+    }
+  ],
+  "reviewWords": [
+    "get-up",
+    "get-dressed",
+    "catch-bus",
+    "make-bed",
+    "set-table",
+    "sweep-floor",
+    "wash-dishes",
+    "take-trash"
+  ],
+  "pages": [
+    {
+      "title": "Ready for our lesson?",
+      "ar": "افتح الكاميرا والميكروفون. هل تسمع معلّمك؟ جهّز ورقة وقلمًا.",
+      "html": "<div class=\"ready-grid\"><div><span aria-hidden=\"true\">◉</span><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2></div><div><span aria-hidden=\"true\">♩</span><h2 lang=\"ar\" dir=\"rtl\">الصوت والميكروفون</h2></div><div><span aria-hidden=\"true\">✓</span><h2 lang=\"ar\" dir=\"rtl\">الاتصال والورقة والقلم</h2></div></div><div class=\"panel\"><p>Say: “Hello! I can hear you.”</p><p class=\"ar\" lang=\"ar\" dir=\"rtl\">قل مرحبًا، وأخبر معلّمك إن كان الصوت غير واضح.</p></div>"
+    },
+    {
+      "title": "A morning. A helpful home.",
+      "ar": "انظر إلى الصورتين. ماذا تفعل قبل المدرسة؟ وكيف تساعد في البيت؟ قل كلمة إن استطعت.",
+      "html": "<div class=\"two\"><img class=\"scene\" src=\"assets/images/catch-bus.jpg\" alt=\"A boy about to board a stationary school bus safely.\"><img class=\"scene\" src=\"assets/images/sweep-floor.jpg\" alt=\"A girl sweeping crumbs into a dustpan with a broom.\"></div>"
+    },
+    {
+      "title": "Three steps before school.",
+      "type": "words",
+      "ids": [
+        "get-up",
+        "get-dressed",
+        "catch-bus"
+      ]
+    },
+    {
+      "title": "Show me the morning.",
+      "type": "rounds",
+      "ar": "سمِّ الفعل في كل صورة. افتح النموذج إذا احتجت، ثم أخفِه وحاول ثانية.",
+      "rounds": [
+        {
+          "image": "get-dressed",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "get dressed",
+          "modelAr": "يرتدي ملابسه",
+          "audio": "get-dressed"
+        },
+        {
+          "image": "catch-bus",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "catch the bus",
+          "modelAr": "يستقلّ الحافلة",
+          "audio": "catch-bus"
+        },
+        {
+          "image": "get-up",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "get up",
+          "modelAr": "ينهض من السرير",
+          "audio": "get-up"
+        }
+      ]
+    },
+    {
+      "title": "Tell me the order.",
+      "type": "sequence",
+      "ar": "قل العبارة الأولى ثم التالية ثم الأخيرة. معلّمك يرتّب الصور حسب كلامك.",
+      "ids": [
+        "catch-bus",
+        "get-up",
+        "get-dressed"
+      ]
+    },
+    {
+      "title": "A bed. A table.",
+      "type": "words",
+      "ids": [
+        "make-bed",
+        "set-table"
+      ]
+    },
+    {
+      "title": "Which job is it?",
+      "ar": "اقرأ العبارة ثم حدّد الصورة. قل العبارة بعد الاختيار.",
+      "questions": [
+        {
+          "id": "M1",
+          "prompt": "I make the bed.",
+          "options": [
+            "make-bed",
+            "catch-bus",
+            "set-table"
+          ],
+          "answer": 0,
+          "hint": "Make the bed = straighten the blanket and pillow.",
+          "hintAr": "ترتيب السرير: تسوية الغطاء والوسادة.",
+          "images": true,
+          "option_permutation": [
+            1,
+            2,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Say both actions.",
+      "type": "rounds",
+      "ar": "سمِّ الفعل أولًا. يمكنك طلب النموذج ثم إخفاؤه.",
+      "rounds": [
+        {
+          "image": "set-table",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "set the table",
+          "modelAr": "يجهّز مائدة الطعام",
+          "audio": "set-table"
+        },
+        {
+          "image": "make-bed",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "make the bed",
+          "modelAr": "يرتّب السرير",
+          "audio": "make-bed"
+        }
+      ]
+    },
+    {
+      "title": "Three ways to keep it clean.",
+      "type": "words",
+      "ids": [
+        "sweep-floor",
+        "wash-dishes",
+        "take-trash"
+      ]
+    },
+    {
+      "title": "Where is the action?",
+      "ar": "اقرأ الجملة واختر الصورة. ثم قل العبارة من دون قراءة.",
+      "questions": [
+        {
+          "id": "M2",
+          "prompt": "I wash the dishes.",
+          "options": [
+            "take-trash",
+            "sweep-floor",
+            "wash-dishes"
+          ],
+          "answer": 2,
+          "hint": "Look for the plate, sponge and sink.",
+          "hintAr": "ابحث عن طبق وإسفنجة وحوض الغسل.",
+          "images": true,
+          "option_permutation": [
+            2,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Name the job.",
+      "type": "rounds",
+      "ar": "قل العبارة المناسبة للصورة، وليس اسم الأداة فقط.",
+      "rounds": [
+        {
+          "image": "take-trash",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "take out the trash",
+          "modelAr": "يُخرج القمامة",
+          "audio": "take-trash"
+        },
+        {
+          "image": "sweep-floor",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "sweep the floor",
+          "modelAr": "يكنس الأرضية",
+          "audio": "sweep-floor"
+        },
+        {
+          "image": "wash-dishes",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "wash the dishes",
+          "modelAr": "يغسل الأطباق",
+          "audio": "wash-dishes"
+        }
+      ]
+    },
+    {
+      "title": "What needs doing?",
+      "type": "job-picker",
+      "ar": "استمع إلى المشكلة التي يقرأها معلّمك. قل الفعل المطلوب؛ معلّمك ينقر الصورة التي اخترتها."
+    },
+    {
+      "title": "Choose your helpful jobs.",
+      "type": "plan",
+      "ar": "اختر عملين أو ثلاثة. قل العبارة أولًا؛ معلّمك ينقر الصورة ليضيفها إلى خطتك."
+    },
+    {
+      "title": "Read the clue. Complete the phrase.",
+      "ar": "اقرأ التلميح، ثم اختر الجزء المناسب من العبارة. قل العبارة كاملة.",
+      "questions": [
+        {
+          "id": "M3",
+          "prompt": "Dinner is ready. I … the table.",
+          "options": [
+            "set",
+            "wash",
+            "take"
+          ],
+          "answer": 0,
+          "hint": "Before eating, put clean plates on the table.",
+          "hintAr": "قبل الأكل نجهّز الأطباق النظيفة على المائدة.",
+          "option_permutation": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "id": "M4",
+          "prompt": "The floor is dirty. I … the floor.",
+          "options": [
+            "catch",
+            "sweep",
+            "make"
+          ],
+          "answer": 1,
+          "hint": "Use a broom on the floor.",
+          "hintAr": "نستخدم المكنسة لكنس الأرضية.",
+          "option_permutation": [
+            0,
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Try without the words.",
+      "type": "rounds",
+      "ar": "قل العبارة من الصورة فقط. عند الخطأ اطلب النموذج، ثم أخفِه وأعد المحاولة.",
+      "rounds": [
+        {
+          "image": "sweep-floor",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "sweep the floor",
+          "modelAr": "يكنس الأرضية",
+          "audio": "sweep-floor"
+        },
+        {
+          "image": "get-dressed",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "get dressed",
+          "modelAr": "يرتدي ملابسه",
+          "audio": "get-dressed"
+        },
+        {
+          "image": "set-table",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "set the table",
+          "modelAr": "يجهّز مائدة الطعام",
+          "audio": "set-table"
+        },
+        {
+          "image": "catch-bus",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "catch the bus",
+          "modelAr": "يستقلّ الحافلة",
+          "audio": "catch-bus"
+        },
+        {
+          "image": "wash-dishes",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "wash the dishes",
+          "modelAr": "يغسل الأطباق",
+          "audio": "wash-dishes"
+        },
+        {
+          "image": "get-up",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "get up",
+          "modelAr": "ينهض من السرير",
+          "audio": "get-up"
+        },
+        {
+          "image": "take-trash",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "take out the trash",
+          "modelAr": "يُخرج القمامة",
+          "audio": "take-trash"
+        },
+        {
+          "image": "make-bed",
+          "prompt": "Say the action.",
+          "ar": "قل العبارة التي تصف الفعل. معلّمك ينقر نيابةً عنك.",
+          "model": "make the bed",
+          "modelAr": "يرتّب السرير",
+          "audio": "make-bed"
+        }
+      ]
+    },
+    {
+      "title": "Make it a sentence.",
+      "type": "rounds",
+      "ar": "اختر عبارتين وقل جملتين. باقي الجولات متاحة إن بقي وقت.",
+      "rounds": [
+        {
+          "image": "make-bed",
+          "prompt": "Say one sentence.",
+          "ar": "قل جملة عن الصورة، ثم جرّب من دون النموذج.",
+          "model": "I make the bed in the morning.",
+          "modelAr": "أرتّب السرير في الصباح.",
+          "audio": "ex-make-bed"
+        },
+        {
+          "image": "catch-bus",
+          "prompt": "Say one sentence.",
+          "ar": "قل جملة عن الصورة، ثم جرّب من دون النموذج.",
+          "model": "I catch the bus to school.",
+          "modelAr": "أستقلّ الحافلة إلى المدرسة.",
+          "audio": "ex-catch-bus"
+        },
+        {
+          "image": "wash-dishes",
+          "prompt": "Say one sentence.",
+          "ar": "قل جملة عن الصورة، ثم جرّب من دون النموذج.",
+          "model": "I wash the dishes after dinner.",
+          "modelAr": "أغسل الأطباق بعد العشاء.",
+          "audio": "ex-wash-dishes"
+        }
+      ]
+    },
+    {
+      "title": "One morning. Two helpful jobs.",
+      "ar": "قل خطوة قبل المدرسة وعملين في البيت، من دون قراءة نموذج. إذا احتجت مساعدة، أخفِ النموذج ثم أعد الجمل.",
+      "html": "<div class=\"exit-plan\"><div><img class=\"scene\" src=\"assets/images/get-dressed.jpg\" alt=\"A fully clothed boy putting on his school overshirt.\"><p class=\"mini\">Before school</p></div><div><img class=\"scene\" src=\"assets/images/sweep-floor.jpg\" alt=\"A girl sweeping crumbs into a dustpan with a broom.\"><p class=\"mini\">At home</p></div><div><img class=\"scene\" src=\"assets/images/set-table.jpg\" alt=\"A boy placing clean dishes on the table before a meal.\"><p class=\"mini\">Before dinner</p></div></div><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><p>I get dressed. I sweep the floor. I set the table.</p><p class=\"ar\" lang=\"ar\" dir=\"rtl\">أرتدي ملابسي. أكنس الأرضية. أجهّز مائدة الطعام.</p><p class=\"mini\">Hide the model. Try again.</p></div></div>"
+    },
+    {
+      "title": "Practise at home.",
+      "ar": "راجع الكلمات، ثم أكمل أنشطة الاستماع والتحدّث والقراءة والكتابة.",
+      "html": "<div class=\"homework-layout\"><div><h2>Listen · Speak · Read · Write</h2><a class=\"button primary\" href=\"review/\" target=\"_blank\" rel=\"noopener\">Open homework ↗</a><p class=\"ar qr-note\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الواجب، ثم أكمل الأنشطة.</p></div><div><img class=\"homework-qr\" src=\"assets/review-qr.png\" alt=\"Homework QR\"><button id=\"enlarge-qr\">Enlarge QR</button></div></div>"
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "L1",
+        "prompt": "Listen. Choose the picture.",
+        "audio": "get-dressed",
+        "images": true,
+        "options": [
+          "catch-bus",
+          "get-dressed",
+          "get-up"
+        ],
+        "answer": 1,
+        "hint": "Use the word cards if you need help.",
+        "hintAr": "ابحث عن الشخص الذي يرتدي ملابسه.",
+        "option_permutation": [
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "id": "L2",
+        "prompt": "Listen. Choose the picture.",
+        "audio": "wash-dishes",
+        "images": true,
+        "options": [
+          "wash-dishes",
+          "sweep-floor",
+          "set-table"
+        ],
+        "answer": 0,
+        "hint": "Use the word cards if you need help.",
+        "hintAr": "ابحث عن غسل الطبق في الحوض.",
+        "option_permutation": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "id": "L3",
+        "prompt": "Listen. Choose the picture.",
+        "audio": "take-trash",
+        "images": true,
+        "options": [
+          "sweep-floor",
+          "make-bed",
+          "take-trash"
+        ],
+        "answer": 2,
+        "hint": "Use the word cards if you need help.",
+        "hintAr": "ابحث عن إخراج كيس القمامة إلى الحاوية.",
+        "option_permutation": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "R1",
+        "prompt": "I … to school.",
+        "options": [
+          "catch the bus",
+          "make the bed",
+          "wash the dishes"
+        ],
+        "answer": 0,
+        "hint": "Think about a way to travel to school.",
+        "hintAr": "فكّر في وسيلة للذهاب إلى المدرسة.",
+        "option_permutation": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "R2",
+        "prompt": "Choose the complete phrase: sweep …",
+        "options": [
+          "the dishes",
+          "the bed",
+          "the floor"
+        ],
+        "answer": 2,
+        "hint": "A broom cleans this part of the room.",
+        "hintAr": "نستخدم المكنسة لتنظيف الأرضية.",
+        "option_permutation": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "R3",
+        "prompt": "Before dinner, I put clean plates on the table. I …",
+        "options": [
+          "get dressed.",
+          "set the table.",
+          "take out the trash."
+        ],
+        "answer": 1,
+        "hint": "This job gets the table ready for eating.",
+        "hintAr": "هذا العمل يجهّز المائدة للأكل.",
+        "option_permutation": [
+          1,
+          2,
+          0
+        ]
+      }
+    ],
+    "speaking": [
+      {
+        "id": "S1",
+        "prompt": "Say the action in the picture.",
+        "ar": "قل العبارة من الصورة. جرّب أولًا، ثم اطلب المساعدة إذا احتجت.",
+        "image": "make-bed",
+        "model": "make the bed",
+        "modelAr": "يرتّب السرير",
+        "audio": "make-bed"
+      },
+      {
+        "id": "S2",
+        "prompt": "Say one thing you do before school.",
+        "ar": "قل جملة عن فعل قبل المدرسة. يمكنك استخدام المثال الخيالي.",
+        "image": "get-up",
+        "model": "I get up at six.",
+        "modelAr": "أنهض من السرير في السادسة.",
+        "audio": "ex-get-up"
+      }
+    ],
+    "writing": [
+      {
+        "id": "W1",
+        "prompt": "Write two short phrases on paper.",
+        "ar": "اكتب عبارتين على ورقتك: واحدة قبل المدرسة وواحدة للمساعدة في البيت.",
+        "model": "get dressed · sweep the floor",
+        "modelAr": "نموذجان للمساعدة؛ يمكنك اختيار عبارتين أخريين من الحصة.",
+        "label": "I wrote two phrases. · كتبتُ عبارتين."
+      },
+      {
+        "id": "W2",
+        "prompt": "Check your two phrases.",
+        "ar": "قارن بالبطاقات. راجع ترتيب الكلمات والتهجئة. صحّح ما يحتاج إلى تعديل.",
+        "label": "I checked and corrected my phrases. · راجعتُ العبارتين وصحّحتُهما."
+      }
+    ]
+  }
+}
