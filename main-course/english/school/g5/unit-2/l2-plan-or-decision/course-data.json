@@ -1,0 +1,364 @@
+{
+  "lesson": 11,
+  "unitLesson": 2,
+  "unit": 2,
+  "slug": "l2-plan-or-decision",
+  "title": "A Plan or a New Decision?",
+  "type": "Grammar",
+  "source": "SB24–25,29 / PDF28–29,33; WB138–139,143. Context contrast is the textbook focus, not a rule that will only ever has one use.",
+  "pages": [
+    {
+      "title": "جاهز؟",
+      "ar": "",
+      "html": "<div class=\"prep-grid\" dir=\"rtl\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"37\" y=\"14\" width=\"22\" height=\"40\" rx=\"11\" fill=\"#e6dce9\"/><path d=\"M27 43v4a21 21 0 0 0 42 0v-4M48 68v14M36 82h24M16 33l-5 9 5 9M80 33l5 9-5 9\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الصوت</h2><p lang=\"ar\" dir=\"rtl\">تسمعني؟ أسمعك؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"13\" y=\"27\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#e1ebe2\"/><path d=\"m61 39 22-11v40L61 57Z\"/><circle cx=\"37\" cy=\"48\" r=\"10\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">لوّح بيدك</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 31a55 55 0 0 1 72 0M24 46a37 37 0 0 1 48 0M37 61a17 17 0 0 1 22 0\"/><circle cx=\"48\" cy=\"77\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">صوت وصورة بلا تقطّع</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"13\" width=\"47\" height=\"68\" rx=\"6\" fill=\"#f0e5d3\"/><path d=\"M30 29h23M30 41h16M30 53h12M59 70l-2-12 22-30 10 8-22 30Z\" fill=\"#fcfaf6\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك</p></div></div><div class=\"prep-sound\"><span dir=\"ltr\">Hello! Can you hear me?</span><button data-audio=\"sound-check\">▶ Test the sound</button></div>"
+    },
+    {
+      "title": "What has already been planned?",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan.png\" alt=\"plan\"></div><div><img class=\"scene\" src=\"assets/images/now.png\" alt=\"now\"></div></div>",
+      "ar": "قارن: موعد اتفقنا عليه أم مشكلة ظهرت الآن؟"
+    },
+    {
+      "title": "A plan made before now",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan.png\" alt=\"plan\"></div><div><div class=\"panel\"><div class=\"audio-line\"><p>I am going to paint my room on Saturday.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-d97478764c4d\">▶</button></div><p><b>am / is / are going to + verb</b></p></div></div></div>",
+      "ar": "خطة اتُّفق عليها من قبل: نستخدم صيغة going to."
+    },
+    {
+      "type": "rounds",
+      "title": "Say the arranged plans",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Maha · Saturday · paint the room",
+          "image": "plan",
+          "model": "She is going to paint her room on Saturday.",
+          "modelAr": "ستطلي غرفتها يوم السبت.",
+          "audio": "a-4fe2f965b60f"
+        },
+        {
+          "prompt": "We · Friday · clean the basement",
+          "image": "basement",
+          "model": "We are going to clean the basement on Friday.",
+          "modelAr": "سننظف الطابق السفلي يوم الجمعة.",
+          "audio": "a-8ef958e08ca1"
+        }
+      ]
+    },
+    {
+      "title": "A decision made now",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/now.png\" alt=\"now\"></div><div><div class=\"panel\"><div class=\"audio-line\"><p>I cannot find the key. I will call Dad.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-0bc4f9cdd15c\">▶</button></div><p><b>will + verb</b></p></div></div></div>",
+      "ar": "ظهرت المشكلة الآن، فقررت الآن."
+    },
+    {
+      "type": "rounds",
+      "title": "Respond to a new problem",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "The gate is locked. Decide what to do.",
+          "image": "gate",
+          "model": "I will get the key.",
+          "modelAr": "سأحضر المفتاح.",
+          "audio": "a-8249d3dce43d"
+        },
+        {
+          "prompt": "The room is hot. Decide what to do.",
+          "image": "plan-b",
+          "model": "I will open the window.",
+          "modelAr": "سأفتح النافذة.",
+          "audio": "a-0beab77d2417"
+        }
+      ]
+    },
+    {
+      "title": "Say what you will not do",
+      "html": "<div class=\"panel\"><div class=\"audio-line\"><p>The oven is hot. I will not touch it.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-988ae49ab4ed\">▶</button></div><div class=\"audio-line\"><p>I won’t touch it.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-1db4438371f1\">▶</button></div><p><b>will not = won’t</b></p></div>",
+      "ar": "قل ما لن تفعله. بعد won’t نستخدم الفعل الأساسي."
+    },
+    {
+      "title": "Choose from the time clue",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q3",
+          "prompt": "We agreed yesterday: we ___ paint on Friday.",
+          "options": [
+            "will to",
+            "are going to",
+            "is going to"
+          ],
+          "answer": 1,
+          "hint": "We → are going to + paint. The arrangement already exists."
+        }
+      ]
+    },
+    {
+      "title": "Ask about a plan",
+      "html": "<div class=\"panel\"><div class=\"audio-line\"><p>Are you going to change your room?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-343897cad5f9\">▶</button></div><div class=\"audio-line\"><p>Yes, I am.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-cc07850c5e92\">▶</button></div><div class=\"audio-line\"><p>No, I am not.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-4ad57088f6db\">▶</button></div></div>",
+      "ar": "اسأل معلّمك ثم أجب عن سؤاله."
+    },
+    {
+      "title": "Ask about a decision",
+      "html": "<div class=\"panel\"><div class=\"audio-line\"><p>Will you help me?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-2d0c1e0fabb4\">▶</button></div><div class=\"audio-line\"><p>Yes, I will.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-ee0cb7d2da68\">▶</button></div><div class=\"audio-line\"><p>No, I won’t.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-f1b4e36f33f4\">▶</button></div></div>",
+      "ar": "اسأل سؤالًا؛ غيّرا الأدوار."
+    },
+    {
+      "type": "rounds",
+      "title": "You ask. I answer.",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Ask me about my arranged weekend plan.",
+          "image": "plan",
+          "model": "Are you going to paint your room?",
+          "modelAr": "هل ستطلي غرفتك؟",
+          "audio": "a-db158b81429c"
+        },
+        {
+          "prompt": "Ask for help with the gate now.",
+          "image": "gate",
+          "model": "Will you help me?",
+          "modelAr": "هل ستساعدني؟",
+          "audio": "a-2d0c1e0fabb4"
+        }
+      ]
+    },
+    {
+      "title": "Repair the sentence",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q4",
+          "prompt": "She are going to design a room.",
+          "options": [
+            "She will to design a room.",
+            "She is going to design a room.",
+            "She is going to designs a room."
+          ],
+          "answer": 1,
+          "hint": "She → is. After going to, use design, not designs."
+        }
+      ]
+    },
+    {
+      "type": "rounds",
+      "title": "Try without the model",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "It was agreed yesterday: he / move the screen.",
+          "image": "screen",
+          "model": "He is going to move the screen.",
+          "modelAr": "سينقل الشاشة.",
+          "audio": "a-b6fa055234cb"
+        },
+        {
+          "prompt": "I need help now: ask me.",
+          "image": "phone",
+          "model": "Will you help me?",
+          "modelAr": "هل ستساعدني؟",
+          "audio": "a-2d0c1e0fabb4"
+        }
+      ]
+    },
+    {
+      "title": "Choose a safe response",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/oven.png\" alt=\"oven\"></div><div><div class=\"panel\"><h2>The oven is hot.</h2><p>Say one thing you will do and one you won’t do.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I will ask an adult. I won’t touch the oven.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-74b540797e0f\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">سأطلب مساعدة شخص بالغ. لن ألمس الفرن.</p></div></div></div></div></div>",
+      "ar": "قل القرار وشيئًا لن تفعله. لا نستخدم فرنًا حقيقيًا."
+    },
+    {
+      "title": "Write a plan and a decision",
+      "html": "<div class=\"panel\"><p>Yesterday, we agreed: Saturday → clean room.</p><p>Now: no key → call Dad.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><p>I am going to clean my room on Saturday. I will call Dad.</p><p lang=\"ar\" dir=\"rtl\" class=\"ar\">اكتب جملتين، ثم راجع الفعل الأساسي.</p></div></div></div>",
+      "ar": "اكتب جملتين على ورقتك. راجع صيغة الفعل ثم عدّل الخطأ."
+    },
+    {
+      "type": "rounds",
+      "title": "A new plan. A new problem.",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Arranged: tomorrow / design a house. Say your plan.",
+          "image": "design",
+          "model": "I am going to design a house tomorrow.",
+          "modelAr": "سأصمم منزلًا غدًا.",
+          "audio": "a-9dc7d3cfbdb0"
+        },
+        {
+          "prompt": "You see an empty fridge. Decide now.",
+          "image": "fridge",
+          "model": "I will buy some food.",
+          "modelAr": "سأشتري بعض الطعام.",
+          "audio": "a-ff07431383a1"
+        }
+      ]
+    },
+    {
+      "title": "Keep practicing",
+      "html": "<div class=\"two\"><div style=\"text-align:center\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l2-plan-or-decision/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"max-width:100%;width:auto;height:auto;max-height:360px\"></a></div><div class=\"panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l2-plan-or-decision/review/\" target=\"_blank\" rel=\"noopener\">Open your practice →</a></div></div>",
+      "ar": "المراجعة في صفحة واحدة: استمع وتحدث واقرأ واكتب."
+    }
+  ],
+  "reviewWords": [
+    "gate",
+    "key",
+    "oven",
+    "screen",
+    "design"
+  ],
+  "words": [
+    {
+      "id": "key",
+      "word": "key",
+      "image": "key",
+      "alt": "key",
+      "ipa": "/kiː/",
+      "ar": "مفتاح",
+      "example": "I have the key.",
+      "exampleAr": "معي المفتاح."
+    },
+    {
+      "id": "gate",
+      "word": "gate",
+      "image": "gate",
+      "alt": "gate",
+      "ipa": "/ɡeɪt/",
+      "ar": "بوابة",
+      "example": "Open the gate.",
+      "exampleAr": "افتح البوابة."
+    },
+    {
+      "id": "screen",
+      "word": "screen",
+      "image": "screen",
+      "alt": "screen",
+      "ipa": "/skriːn/",
+      "ar": "شاشة",
+      "example": "There is a big screen.",
+      "exampleAr": "توجد شاشة كبيرة."
+    },
+    {
+      "id": "oven",
+      "word": "oven",
+      "image": "oven",
+      "alt": "oven",
+      "ipa": "/ˈʌv.ən/",
+      "ar": "فرن",
+      "example": "The oven is in the kitchen.",
+      "exampleAr": "الفرن في المطبخ."
+    },
+    {
+      "id": "design",
+      "word": "design",
+      "image": "design",
+      "alt": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "ar": "تصميم",
+      "example": "I like this design.",
+      "exampleAr": "يعجبني هذا التصميم."
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "q22",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "empty",
+          "plan",
+          "now"
+        ],
+        "answer": 1,
+        "hint": "An existing arrangement is on the calendar.",
+        "audio": "a-14a6341404ba",
+        "images": true
+      },
+      {
+        "id": "q23",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "fridge",
+          "phone",
+          "oven"
+        ],
+        "answer": 1,
+        "hint": "Call Dad: which object?",
+        "audio": "a-0bc4f9cdd15c",
+        "images": true
+      },
+      {
+        "id": "q24",
+        "prompt": "Choose the thing they will NOT touch.",
+        "options": [
+          "screen",
+          "gate",
+          "oven"
+        ],
+        "answer": 2,
+        "hint": "Listen for the hot object.",
+        "audio": "a-988ae49ab4ed",
+        "images": true
+      },
+      {
+        "id": "q25",
+        "prompt": "We ___ going to change the window.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 1,
+        "hint": "We → are."
+      },
+      {
+        "id": "q26",
+        "prompt": "I will ___ the key now.",
+        "options": [
+          "get",
+          "gets",
+          "getting"
+        ],
+        "answer": 0,
+        "hint": "Will + base verb."
+      }
+    ],
+    "speaking": [
+      {
+        "id": "s1",
+        "prompt": "Say a planned change for Saturday.",
+        "image": "plan",
+        "model": "I am going to paint my room.",
+        "modelAr": "سأطلي غرفتي.",
+        "audio": "a-d4de00f3230e",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s2",
+        "prompt": "The gate is locked. Make a decision now.",
+        "image": "gate",
+        "model": "I will get the key.",
+        "modelAr": "سأحضر المفتاح.",
+        "audio": "a-8249d3dce43d",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s3",
+        "prompt": "Ask a question about my plan.",
+        "image": "plan-b",
+        "model": "Are you going to change your room?",
+        "modelAr": "هل ستغيّر غرفتك؟",
+        "audio": "a-343897cad5f9",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      }
+    ],
+    "writing": [
+      {
+        "id": "w1",
+        "prompt": "Write one arranged plan and one decision made now. Circle the verbs.",
+        "model": "I am going to clean my room. I will open the window.",
+        "modelAr": "اكتب جملتين مختلفتين في المعنى. راجع الفعل الأساسي.",
+        "ar": "اكتب جملتين مختلفتين في المعنى. راجع الفعل الأساسي.",
+        "label": "I wrote and checked it on paper. · كتبت وراجعت على الورقة"
+      }
+    ],
+    "resourceHtml": "<article class=\"resource lesson-reference\"><h3>A plan made before now</h3><div class=\"two\"><div><img class=\"scene\" src=\"../assets/images/plan.png\" alt=\"plan\"></div><div><div class=\"panel\"><div class=\"audio-line\"><p>I am going to paint my room on Saturday.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-d97478764c4d\">▶</button></div><p><b>am / is / are going to + verb</b></p></div></div></div></article><article class=\"resource lesson-reference\"><h3>A decision made now</h3><div class=\"two\"><div><img class=\"scene\" src=\"../assets/images/now.png\" alt=\"now\"></div><div><div class=\"panel\"><div class=\"audio-line\"><p>I cannot find the key. I will call Dad.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-0bc4f9cdd15c\">▶</button></div><p><b>will + verb</b></p></div></div></div></article>"
+  }
+}

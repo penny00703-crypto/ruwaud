@@ -1,0 +1,331 @@
+{
+  "lesson": 16,
+  "unitLesson": 7,
+  "unit": 2,
+  "slug": "l7-my-future-home",
+  "title": "My Future Home",
+  "type": "Unit show",
+  "source": "SB32–33 / PDF36–37; WB146–147. Textbook future-building ideas attributed to the text; project adapted to online 1:1.",
+  "pages": [
+    {
+      "title": "جاهز؟",
+      "ar": "",
+      "html": "<div class=\"prep-grid\" dir=\"rtl\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"37\" y=\"14\" width=\"22\" height=\"40\" rx=\"11\" fill=\"#e6dce9\"/><path d=\"M27 43v4a21 21 0 0 0 42 0v-4M48 68v14M36 82h24M16 33l-5 9 5 9M80 33l5 9-5 9\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الصوت</h2><p lang=\"ar\" dir=\"rtl\">تسمعني؟ أسمعك؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"13\" y=\"27\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#e1ebe2\"/><path d=\"m61 39 22-11v40L61 57Z\"/><circle cx=\"37\" cy=\"48\" r=\"10\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">لوّح بيدك</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 31a55 55 0 0 1 72 0M24 46a37 37 0 0 1 48 0M37 61a17 17 0 0 1 22 0\"/><circle cx=\"48\" cy=\"77\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">صوت وصورة بلا تقطّع</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"13\" width=\"47\" height=\"68\" rx=\"6\" fill=\"#f0e5d3\"/><path d=\"M30 29h23M30 41h16M30 53h12M59 70l-2-12 22-30 10 8-22 30Z\" fill=\"#fcfaf6\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك</p></div></div><div class=\"prep-sound\"><span dir=\"ltr\">Hello! Can you hear me?</span><button data-audio=\"sound-check\">▶ Test the sound</button></div>"
+    },
+    {
+      "title": "Build a plan with words",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-a.png\" alt=\"plan a\"></div><div><div class=\"panel\"><h2>A home for the future</h2><p>Choose rooms. Explain the plan. Change one thing.</p></div></div></div>",
+      "ar": "ستصمم بيتًا وتشرحه ثم تعدّل الخطة عند ظهور احتياج جديد."
+    },
+    {
+      "title": "Explore three textbook ideas",
+      "html": "<div class=\"panel\"><div class=\"grid3\"><div><h2>Tower</h2><p>Homes, shops and offices in one tall building.</p></div><div><h2>Stadium</h2><p>Improve a layout using strong materials.</p></div><div><h2>Farmhouse</h2><p>Grow food and reuse rainwater.</p></div></div></div>",
+      "ar": "هذه أفكار واردة في نص الكتاب، وليست تقريرًا عن حالة المشاريع اليوم."
+    },
+    {
+      "title": "Choose a useful idea",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q16",
+          "prompt": "A family wants to grow food. Which idea helps?",
+          "options": [
+            "A locked empty room",
+            "A building with growing space",
+            "A building with only screens"
+          ],
+          "answer": 1,
+          "hint": "The Farmhouse idea includes growing food."
+        }
+      ]
+    },
+    {
+      "title": "Choose your materials",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/materials.png\" alt=\"materials\"></div><div><div class=\"panel\"><p><b>Wood</b> · a natural material</p><p><b>Glass</b> · lets light through</p><p><b>Brick</b> · strong walls</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I am going to use glass for the windows.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-668aecb56392\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">سأستخدم الزجاج للنوافذ.</p></div></div></div></div></div>",
+      "ar": "هذه خطة لغوية، لا تعليمات بناء حقيقية."
+    },
+    {
+      "title": "Read your design brief",
+      "html": "<div class=\"panel\"><h2>Space: 8 m × 6 m</h2><p>A kitchen · a bedroom · a living room</p><p>A quiet reading corner · an entrance</p></div>",
+      "ar": "المطلوب واضح: الغرف والمساحة وركن القراءة. لا تحتاج إلى البحث خارج الدرس."
+    },
+    {
+      "title": "Tell me your layout",
+      "html": "<div class=\"design-board\" data-design-board data-home=\"true\"></div>",
+      "ar": "صف أماكن العناصر. معلّمك يعدّل اللوحة وفق كلامك."
+    },
+    {
+      "type": "rounds",
+      "title": "Explain two choices",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "What materials will you use for a window?",
+          "image": "materials",
+          "model": "I will use glass for the window.",
+          "modelAr": "سأستخدم الزجاج للنافذة.",
+          "audio": "a-bf462aa8fe59"
+        },
+        {
+          "prompt": "What will you put in the reading corner?",
+          "image": "corner",
+          "model": "I will put a shelf and a cushion there.",
+          "modelAr": "سأضع رفًا ووسادة هناك.",
+          "audio": "a-54af1f8da0f5"
+        }
+      ]
+    },
+    {
+      "title": "Add the measurements",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-a.png\" alt=\"plan a\"></div><div><div class=\"panel\"><h2>8 m × 6 m</h2><p>Point to the length. Point to the width.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>The home is eight meters long and six meters wide.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-060912dc541d\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">طول البيت ثمانية أمتار وعرضه ستة أمتار.</p></div></div></div></div></div>",
+      "ar": "قل القياسات، ثم اكتبها على مخطط ورقي بسيط."
+    },
+    {
+      "title": "Make your one-page plan",
+      "html": "<div class=\"panel\"><p>Draw four simple boxes. Label the rooms.</p><p>Add the measurements and one material.</p><p>Write two sentences about your plan.</p></div>",
+      "ar": "استخدم ورقة وقلمًا. الرسم البسيط كافٍ؛ المهم وضوح اللغة والمعلومات."
+    },
+    {
+      "title": "Present your future home",
+      "html": "<div class=\"panel\"><h2>Rooms → layout → materials → measurements</h2><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>My home has a kitchen and a bedroom. I am going to use glass for the windows. It is eight meters long.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-c26e1cf71096\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">اعرض فكرتك ثم أخفِ النموذج.</p></div></div></div>",
+      "ar": "اعرض الورقة واشرح ثلاث معلومات على الأقل."
+    },
+    {
+      "title": "A new client request",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/front-yard.png\" alt=\"front yard\"></div><div><div class=\"panel\"><h2>We need a place to play outside.</h2><p>What will you change?</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I will add a front yard.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-7c21cffd20fa\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">سأضيف فناءً أماميًا.</p></div></div></div></div></div>",
+      "ar": "احتياج جديد بعد الخطة: اتخذ قرارًا وقل ما ستغيّره."
+    },
+    {
+      "title": "Revise your plan",
+      "html": "<div class=\"design-board\" data-design-board data-home=\"true\"></div>",
+      "ar": "أضف التغيير إلى ورقتك. اشرح ما بقي وما تغير."
+    },
+    {
+      "type": "rounds",
+      "title": "Fix and say it again",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "“We is going to use wood.” Correct it.",
+          "image": "materials",
+          "model": "We are going to use wood.",
+          "modelAr": "سنستخدم الخشب.",
+          "audio": "a-46bbf9bbfd1e"
+        },
+        {
+          "prompt": "Now tell me your own planned material.",
+          "image": "design",
+          "model": "I am going to use glass.",
+          "modelAr": "سأستخدم الزجاج.",
+          "audio": "a-136821f79ebd"
+        }
+      ]
+    },
+    {
+      "title": "Answer a new question",
+      "html": "<div class=\"panel\"><h2>What will you not add? Why?</h2><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I won’t add a big screen because I want a quiet reading space.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-0f0486aa542c\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">لن أضيف شاشة كبيرة لأنني أريد مكانًا هادئًا للقراءة.</p></div></div></div>",
+      "ar": "أجب عن سؤال جديد، ولا تقرأ جمل العرض نفسها."
+    },
+    {
+      "title": "Show your finished plan",
+      "html": "<div class=\"panel\"><h2>Show your paper.</h2><p>Name a room. Give a measurement. Explain one change.</p></div>",
+      "ar": "اعرض المنتج النهائي والفرق بين الخطة الأولى والخطة المعدلة."
+    },
+    {
+      "title": "What can you use in real life?",
+      "html": "<div class=\"panel\"><h2>Describe a room you know.</h2><p>Say one planned change and one new decision.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I am going to move my desk. I will add a shelf.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-498f266a5de2\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">قل فكرتين تناسبان غرفتك.</p></div></div></div>",
+      "ar": "انقل اللغة إلى غرفة حقيقية أو خيالية من اختيارك."
+    },
+    {
+      "title": "Keep practicing",
+      "html": "<div class=\"two\"><div style=\"text-align:center\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l7-my-future-home/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"max-width:100%;width:auto;height:auto;max-height:360px\"></a></div><div class=\"panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l7-my-future-home/review/\" target=\"_blank\" rel=\"noopener\">Open your practice →</a></div></div>",
+      "ar": "المراجعة في صفحة واحدة: استمع وتحدث واقرأ واكتب."
+    }
+  ],
+  "reviewWords": [
+    "materials",
+    "measurements",
+    "layout",
+    "design",
+    "shelf",
+    "cushion",
+    "front-yard"
+  ],
+  "words": [
+    {
+      "id": "design",
+      "word": "design",
+      "image": "design",
+      "alt": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "ar": "تصميم",
+      "example": "I like this design.",
+      "exampleAr": "يعجبني هذا التصميم."
+    },
+    {
+      "id": "layout",
+      "word": "layout",
+      "image": "layout",
+      "alt": "layout",
+      "ipa": "/ˈleɪ.aʊt/",
+      "ar": "مخطط توزيع الغرف",
+      "example": "Look at the layout.",
+      "exampleAr": "انظر إلى مخطط توزيع الغرف."
+    },
+    {
+      "id": "materials",
+      "word": "materials",
+      "image": "materials",
+      "alt": "materials",
+      "ipa": "/məˈtɪr.i.əlz/",
+      "ar": "مواد البناء",
+      "example": "We need strong materials.",
+      "exampleAr": "نحتاج إلى مواد بناء قوية."
+    },
+    {
+      "id": "measurements",
+      "word": "measurements",
+      "image": "measurements",
+      "alt": "measurements",
+      "ipa": "/ˈmeʒ.ɚ.mənts/",
+      "ar": "قياسات",
+      "example": "Check the measurements.",
+      "exampleAr": "تحقق من القياسات."
+    },
+    {
+      "id": "shelf",
+      "word": "shelf",
+      "image": "shelf",
+      "alt": "shelf",
+      "ipa": "/ʃelf/",
+      "ar": "رف",
+      "example": "Put the books on the shelf.",
+      "exampleAr": "ضع الكتب على الرف."
+    },
+    {
+      "id": "cushion",
+      "word": "cushion",
+      "image": "cushion",
+      "alt": "cushion",
+      "ipa": "/ˈkʊʃ.ən/",
+      "ar": "وسادة",
+      "example": "This cushion is soft.",
+      "exampleAr": "هذه الوسادة ناعمة."
+    },
+    {
+      "id": "front-yard",
+      "word": "front yard",
+      "image": "front-yard",
+      "alt": "front yard",
+      "ipa": "/ˌfrʌnt ˈjɑːrd/",
+      "ar": "فناء أمامي",
+      "example": "We play in the front yard.",
+      "exampleAr": "نلعب في الفناء الأمامي."
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "q47",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "screen",
+          "materials",
+          "key"
+        ],
+        "answer": 1,
+        "hint": "What does the architect need?",
+        "audio": "a-612623b85eac",
+        "images": true
+      },
+      {
+        "id": "q48",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "basement",
+          "fridge",
+          "front-yard"
+        ],
+        "answer": 2,
+        "hint": "Choose the new outside space.",
+        "audio": "a-c6ed80b47700",
+        "images": true
+      },
+      {
+        "id": "q49",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "oven",
+          "screen",
+          "shelf"
+        ],
+        "answer": 2,
+        "hint": "Which object belongs in the reading corner?",
+        "audio": "a-eaf765a5f933",
+        "images": true
+      },
+      {
+        "id": "q50",
+        "prompt": "A plan is 8 m long and 6 m wide. What do these numbers tell you?",
+        "options": [
+          "Materials",
+          "Measurements",
+          "Color"
+        ],
+        "answer": 1,
+        "hint": "Length and width are measurements."
+      },
+      {
+        "id": "q51",
+        "prompt": "You already planned a shelf. Now you need a soft seat. Which is a new decision?",
+        "options": [
+          "I am shelf.",
+          "I will add a cushion.",
+          "I will to cushion."
+        ],
+        "answer": 1,
+        "hint": "Will + add: a new decision."
+      }
+    ],
+    "speaking": [
+      {
+        "id": "s1",
+        "prompt": "Name two rooms in your future home.",
+        "image": "plan-a",
+        "model": "It has a kitchen and a bedroom.",
+        "modelAr": "به مطبخ وغرفة نوم.",
+        "audio": "a-9e951a47fd58",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s2",
+        "prompt": "Explain one material choice.",
+        "image": "materials",
+        "model": "I will use glass for the windows.",
+        "modelAr": "سأستخدم الزجاج للنوافذ.",
+        "audio": "a-43d758ce6a58",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s3",
+        "prompt": "A new request: somewhere to play outside. Respond.",
+        "image": "front-yard",
+        "model": "I will add a front yard.",
+        "modelAr": "سأضيف فناءً أماميًا.",
+        "audio": "a-7c21cffd20fa",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      }
+    ],
+    "writing": [
+      {
+        "id": "w1",
+        "prompt": "Draw a simple home plan. Label rooms, add measurements, and write two plan sentences. Revise one thing for a new need.",
+        "model": "I am going to use glass for the windows. I will add a front yard.",
+        "modelAr": "ارسم مخططًا بسيطًا وسمّ الغرف وأضف القياسات وجملتين. عدّل شيئًا لحاجة جديدة.",
+        "ar": "ارسم مخططًا بسيطًا وسمّ الغرف وأضف القياسات وجملتين. عدّل شيئًا لحاجة جديدة.",
+        "label": "I wrote and checked it on paper. · كتبت وراجعت على الورقة"
+      }
+    ],
+    "resourceHtml": ""
+  }
+}

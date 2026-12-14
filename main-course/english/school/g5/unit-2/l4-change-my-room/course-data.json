@@ -1,0 +1,339 @@
+{
+  "lesson": 13,
+  "unitLesson": 4,
+  "unit": 2,
+  "slug": "l4-change-my-room",
+  "title": "Change My Room",
+  "type": "Reading",
+  "source": "SB26,30 / PDF30,34; WB140,144. Faithful shortened reading adaptations; no claim of word-for-word complete textbook reading.",
+  "pages": [
+    {
+      "title": "جاهز؟",
+      "ar": "",
+      "html": "<div class=\"prep-grid\" dir=\"rtl\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"37\" y=\"14\" width=\"22\" height=\"40\" rx=\"11\" fill=\"#e6dce9\"/><path d=\"M27 43v4a21 21 0 0 0 42 0v-4M48 68v14M36 82h24M16 33l-5 9 5 9M80 33l5 9-5 9\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الصوت</h2><p lang=\"ar\" dir=\"rtl\">تسمعني؟ أسمعك؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"13\" y=\"27\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#e1ebe2\"/><path d=\"m61 39 22-11v40L61 57Z\"/><circle cx=\"37\" cy=\"48\" r=\"10\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">لوّح بيدك</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 31a55 55 0 0 1 72 0M24 46a37 37 0 0 1 48 0M37 61a17 17 0 0 1 22 0\"/><circle cx=\"48\" cy=\"77\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">صوت وصورة بلا تقطّع</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"13\" width=\"47\" height=\"68\" rx=\"6\" fill=\"#f0e5d3\"/><path d=\"M30 29h23M30 41h16M30 53h12M59 70l-2-12 22-30 10 8-22 30Z\" fill=\"#fcfaf6\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك</p></div></div><div class=\"prep-sound\"><span dir=\"ltr\">Hello! Can you hear me?</span><button data-audio=\"sound-check\">▶ Test the sound</button></div>"
+    },
+    {
+      "title": "What might be a dream?",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/sophie.png\" alt=\"sophie\"></div><div><div class=\"panel\"><h2>Look, then read to check.</h2><p>A real event? A dream?</p></div></div></div>",
+      "ar": "خمّن من الصورة، لكن ابحث عن الدليل في النص."
+    },
+    {
+      "title": "Read: Sophie arrives",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/sophie.png\" alt=\"sophie\"></div><div><div class=\"panel\"><p>Sophie was nervous about moving. Her friends said the new house was haunted. At the new house, she saw a slide from a bedroom window to the yard. Later, she heard voices in the basement. Three raccoons were painting the walls!</p></div></div></div>",
+      "ar": "اقرأ جزءًا جزءًا. nervous: متوترة؛ haunted: مسكون بالأشباح."
+    },
+    {
+      "title": "Use the words, not only the picture",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q8",
+          "prompt": "How did Sophie feel at first?",
+          "options": [
+            "angry",
+            "excited",
+            "nervous"
+          ],
+          "answer": 2,
+          "hint": "The first sentence says Sophie was nervous."
+        }
+      ]
+    },
+    {
+      "title": "Read: the sound that changes everything",
+      "html": "<div class=\"panel\"><p>Beep, beep! Sophie’s alarm clock rang. She opened her eyes. Her dad said, “We will buy paint today.” The painting raccoons were part of a strange dream.</p></div>",
+      "ar": "alarm clock: منبّه. ما الكلمة التي تدل على الحلم؟"
+    },
+    {
+      "title": "Find the proof",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q9",
+          "prompt": "What proves that the raccoons were in a dream?",
+          "options": [
+            "She saw a big gate.",
+            "Her alarm clock rang and she opened her eyes.",
+            "The house was big."
+          ],
+          "answer": 1,
+          "hint": "Look at the ending: alarm clock, opened her eyes, strange dream."
+        }
+      ]
+    },
+    {
+      "title": "Put the events in order",
+      "html": "<div class=\"panel\"><p>A · The alarm clock rings.</p><p>B · Sophie hears voices.</p><p>C · Sophie worries about moving.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><p>C, B, A. She worries, hears voices, then wakes up.</p><p lang=\"ar\" dir=\"rtl\" class=\"ar\">رتّب ثم اذكر كلمات النص الدالة.</p></div></div></div>",
+      "ar": "قل الترتيب ثم اشرح كيف عرفت."
+    },
+    {
+      "type": "words",
+      "title": "Before you read Kai’s plan",
+      "ids": [
+        "cushion",
+        "corner",
+        "empty"
+      ]
+    },
+    {
+      "title": "Read: Kai’s new design",
+      "html": "<div class=\"panel\"><p>Kai won a bedroom-design competition. He talked to an architect. They are going to make his room bigger and put cushions in a corner. Two small windows will become one big window. Kai will not ask for a slide because he will not use it.</p></div>",
+      "ar": "اقرأ لتعرف: ما الذي سيتغير؟ وما الذي لا يريده؟"
+    },
+    {
+      "title": "Match the claim to the text",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q10",
+          "prompt": "What will happen to the windows?",
+          "options": [
+            "Two small become one big.",
+            "One big becomes two small.",
+            "The windows will stay the same."
+          ],
+          "answer": 0,
+          "hint": "Find: Two small windows will become one big window."
+        }
+      ]
+    },
+    {
+      "title": "Read: a secret space",
+      "html": "<div class=\"panel\"><p>The builders are going to change an empty closet into a secret space. Kai hopes a fridge will fit inside. If it does not fit, he will put a screen there. Work starts next week. He hopes it finishes before his birthday.</p></div>",
+      "ar": "closet: خزانة. اقرأ الخطة البديلة ووقت البدء."
+    },
+    {
+      "title": "Why might Kai use a screen?",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q11",
+          "prompt": "He may put a screen in the closet because ___.",
+          "options": [
+            "he hates fridges",
+            "the builders forgot the window",
+            "a fridge may not fit"
+          ],
+          "answer": 2,
+          "hint": "The text says: If it does not fit, he will put a screen there."
+        }
+      ]
+    },
+    {
+      "title": "Fix my reading mistake",
+      "html": "<div class=\"panel\"><h2>“Kai will ask for a slide.”</h2><p>Find the sentence that proves this is wrong.</p><details><summary>Read again</summary><p>Kai won a bedroom-design competition. He talked to an architect. They are going to make his room bigger and put cushions in a corner. Two small windows will become one big window. Kai will not ask for a slide because he will not use it.</p></details><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><p>Kai will not ask for a slide because he will not use it.</p><p lang=\"ar\" dir=\"rtl\" class=\"ar\">انتبه إلى not وbecause.</p></div></div></div>",
+      "ar": "صحح العبارة بالدليل، لا بالتخمين."
+    },
+    {
+      "title": "Read a new note",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q12",
+          "prompt": "“We are going to start on Monday. I hope we finish before Friday.” What is certain in the plan?",
+          "options": [
+            "Finish Monday",
+            "Start Monday",
+            "Finish Friday"
+          ],
+          "answer": 1,
+          "hint": "Start is the plan. Hope does not promise completion."
+        }
+      ]
+    },
+    {
+      "type": "rounds",
+      "title": "Be Sophie. Then be Kai.",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Sophie: what surprised you in the dream?",
+          "image": "sophie",
+          "model": "Raccoons were painting the walls.",
+          "modelAr": "كانت حيوانات الراكون تطلي الجدران.",
+          "audio": "a-24c2f02d43e4"
+        },
+        {
+          "prompt": "Kai: name one planned change.",
+          "image": "plan-b",
+          "model": "I am going to make my room bigger.",
+          "modelAr": "سأجعل غرفتي أكبر.",
+          "audio": "a-f4b15894a5e8"
+        }
+      ]
+    },
+    {
+      "title": "Write a fact and its evidence",
+      "html": "<div class=\"panel\"><p>Choose Sophie or Kai.</p><p>Write one fact. Copy the words that support it.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><p>Kai does not want a slide. “He will not use it.”</p><p lang=\"ar\" dir=\"rtl\" class=\"ar\">اكتب حقيقة ثم كلمات الدليل.</p></div></div></div>",
+      "ar": "اكتب على الورق، ثم اعرض الجملة والدليل على الكاميرا."
+    },
+    {
+      "type": "rounds",
+      "title": "Show me the difference",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "How do you know Sophie was dreaming?",
+          "image": "sophie",
+          "model": "Her alarm clock rang and she opened her eyes.",
+          "modelAr": "رنّ المنبه وفتحت عينيها.",
+          "audio": "a-090de3d63771"
+        },
+        {
+          "prompt": "What is Kai’s backup idea for the closet?",
+          "image": "screen",
+          "model": "He will put a screen there.",
+          "modelAr": "سيضع شاشة هناك.",
+          "audio": "a-33e8951d5b0d"
+        }
+      ]
+    },
+    {
+      "title": "Keep practicing",
+      "html": "<div class=\"two\"><div style=\"text-align:center\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l4-change-my-room/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"max-width:100%;width:auto;height:auto;max-height:360px\"></a></div><div class=\"panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l4-change-my-room/review/\" target=\"_blank\" rel=\"noopener\">Open your practice →</a></div></div>",
+      "ar": "المراجعة في صفحة واحدة: استمع وتحدث واقرأ واكتب."
+    }
+  ],
+  "reviewWords": [
+    "cushion",
+    "corner",
+    "empty"
+  ],
+  "words": [
+    {
+      "id": "corner",
+      "word": "corner",
+      "image": "corner",
+      "alt": "corner",
+      "ipa": "/ˈkɔːr.nɚ/",
+      "ar": "زاوية",
+      "example": "The cushion is in the corner.",
+      "exampleAr": "الوسادة في الزاوية."
+    },
+    {
+      "id": "cushion",
+      "word": "cushion",
+      "image": "cushion",
+      "alt": "cushion",
+      "ipa": "/ˈkʊʃ.ən/",
+      "ar": "وسادة",
+      "example": "This cushion is soft.",
+      "exampleAr": "هذه الوسادة ناعمة."
+    },
+    {
+      "id": "empty",
+      "word": "empty",
+      "image": "empty",
+      "alt": "empty",
+      "ipa": "/ˈemp.ti/",
+      "ar": "فارغ",
+      "example": "The room is empty.",
+      "exampleAr": "الغرفة فارغة."
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "q32",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "gate",
+          "oven",
+          "basement"
+        ],
+        "answer": 2,
+        "hint": "Where did she hear voices?",
+        "audio": "a-6abd05e29f26",
+        "images": true
+      },
+      {
+        "id": "q33",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "screen",
+          "cushion",
+          "fridge"
+        ],
+        "answer": 1,
+        "hint": "Which objects will Kai add?",
+        "audio": "a-65163549a467",
+        "images": true
+      },
+      {
+        "id": "q34",
+        "prompt": "Choose Kai’s backup idea if the fridge does not fit.",
+        "options": [
+          "fridge",
+          "screen",
+          "shelf"
+        ],
+        "answer": 1,
+        "hint": "Listen for the backup choice.",
+        "audio": "a-26a4b9b680ba",
+        "images": true
+      },
+      {
+        "id": "q35",
+        "prompt": "Sophie opened her eyes when the alarm rang. The raccoons were part of a dream. Which is the evidence?",
+        "options": [
+          "She likes paint.",
+          "The gate was big.",
+          "Her alarm rang and she opened her eyes."
+        ],
+        "answer": 2,
+        "hint": "Choose the words that show she woke up."
+      },
+      {
+        "id": "q36",
+        "prompt": "Kai won a competition. He will not ask for a slide because he will not use it. Why no slide?",
+        "options": [
+          "He did not win.",
+          "His room has no windows.",
+          "He will not use it."
+        ],
+        "answer": 2,
+        "hint": "Find the reason after because."
+      }
+    ],
+    "speaking": [
+      {
+        "id": "s1",
+        "prompt": "What happened in Sophie’s dream?",
+        "image": "sophie",
+        "model": "Raccoons were painting the walls.",
+        "modelAr": "كانت حيوانات الراكون تطلي الجدران.",
+        "audio": "a-24c2f02d43e4",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s2",
+        "prompt": "Name a change Kai planned.",
+        "image": "cushion",
+        "model": "He is going to put cushions in a corner.",
+        "modelAr": "سيضع وسائد في زاوية.",
+        "audio": "a-8a4f2fd98d3b",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s3",
+        "prompt": "What could go in the secret space?",
+        "image": "screen",
+        "model": "He will put a fridge there, or he will put a screen there.",
+        "modelAr": "ثلاجة أو شاشة.",
+        "audio": "a-3068c5217742",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      }
+    ],
+    "writing": [
+      {
+        "id": "w1",
+        "prompt": "Write one fact about Kai. Copy a short phrase from the reading above to prove it.",
+        "model": "Kai does not want a slide. He will not use it.",
+        "modelAr": "اكتب حقيقة ودليلها من النص. لا تعتمد على الصورة فقط.",
+        "ar": "اكتب حقيقة ودليلها من النص. لا تعتمد على الصورة فقط.",
+        "label": "I wrote and checked it on paper. · كتبت وراجعت على الورقة"
+      }
+    ],
+    "resourceHtml": "<article class=\"resource lesson-reference\"><h3>Read: Sophie arrives</h3><div class=\"two\"><div><img class=\"scene\" src=\"../assets/images/sophie.png\" alt=\"sophie\"></div><div><div class=\"panel\"><p>Sophie was nervous about moving. Her friends said the new house was haunted. At the new house, she saw a slide from a bedroom window to the yard. Later, she heard voices in the basement. Three raccoons were painting the walls!</p></div></div></div></article><article class=\"resource lesson-reference\"><h3>Read: the sound that changes everything</h3><div class=\"panel\"><p>Beep, beep! Sophie’s alarm clock rang. She opened her eyes. Her dad said, “We will buy paint today.” The painting raccoons were part of a strange dream.</p></div></article><article class=\"resource lesson-reference\"><h3>Read: Kai’s new design</h3><div class=\"panel\"><p>Kai won a bedroom-design competition. He talked to an architect. They are going to make his room bigger and put cushions in a corner. Two small windows will become one big window. Kai will not ask for a slide because he will not use it.</p></div></article><article class=\"resource lesson-reference\"><h3>Read: a secret space</h3><div class=\"panel\"><p>The builders are going to change an empty closet into a secret space. Kai hopes a fridge will fit inside. If it does not fit, he will put a screen there. Work starts next week. He hopes it finishes before his birthday.</p></div></article>"
+  }
+}

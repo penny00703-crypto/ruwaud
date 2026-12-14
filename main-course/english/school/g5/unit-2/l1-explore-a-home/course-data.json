@@ -1,0 +1,499 @@
+{
+  "lesson": 10,
+  "unitLesson": 1,
+  "unit": 2,
+  "slug": "l1-explore-a-home",
+  "title": "Explore a Home",
+  "type": "Vocabulary",
+  "source": "SB22–23 / PDF26–27; WB136–137 / PDF140–141; design terms reused L12,L14,L16",
+  "pages": [
+    {
+      "title": "جاهز؟",
+      "ar": "",
+      "html": "<div class=\"prep-grid\" dir=\"rtl\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"37\" y=\"14\" width=\"22\" height=\"40\" rx=\"11\" fill=\"#e6dce9\"/><path d=\"M27 43v4a21 21 0 0 0 42 0v-4M48 68v14M36 82h24M16 33l-5 9 5 9M80 33l5 9-5 9\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الصوت</h2><p lang=\"ar\" dir=\"rtl\">تسمعني؟ أسمعك؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"13\" y=\"27\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#e1ebe2\"/><path d=\"m61 39 22-11v40L61 57Z\"/><circle cx=\"37\" cy=\"48\" r=\"10\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">لوّح بيدك</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 31a55 55 0 0 1 72 0M24 46a37 37 0 0 1 48 0M37 61a17 17 0 0 1 22 0\"/><circle cx=\"48\" cy=\"77\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">صوت وصورة بلا تقطّع</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"13\" width=\"47\" height=\"68\" rx=\"6\" fill=\"#f0e5d3\"/><path d=\"M30 29h23M30 41h16M30 53h12M59 70l-2-12 22-30 10 8-22 30Z\" fill=\"#fcfaf6\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك</p></div></div><div class=\"prep-sound\"><span dir=\"ltr\">Hello! Can you hear me?</span><button data-audio=\"sound-check\">▶ Test the sound</button></div>"
+    },
+    {
+      "title": "Which home would you choose?",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-a.png\" alt=\"plan a\"></div><div><img class=\"scene\" src=\"assets/images/plan-b.png\" alt=\"plan b\"></div></div>",
+      "ar": "اختر مخططًا. قل اسم غرفة تعرفها."
+    },
+    {
+      "type": "words",
+      "title": "At the entrance",
+      "ids": [
+        "key",
+        "entrance",
+        "gate"
+      ]
+    },
+    {
+      "type": "rounds",
+      "title": "Help me get inside",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "What do I need to open the lock?",
+          "image": "key",
+          "model": "You need the key.",
+          "modelAr": "تحتاج إلى المفتاح.",
+          "audio": "a-77a2933ef523"
+        },
+        {
+          "prompt": "Name the way into the house.",
+          "image": "entrance",
+          "model": "This is the entrance.",
+          "modelAr": "هذا هو المدخل.",
+          "audio": "a-d9b4d0da4345"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Inside the house",
+      "ids": [
+        "basement",
+        "fridge",
+        "oven"
+      ]
+    },
+    {
+      "type": "rounds",
+      "title": "Give me a kitchen clue",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Where can I keep food cold?",
+          "image": "fridge",
+          "model": "In the fridge.",
+          "modelAr": "في الثلاجة.",
+          "audio": "a-225317902a7f"
+        },
+        {
+          "prompt": "Name this place below the house.",
+          "image": "basement",
+          "model": "The basement.",
+          "modelAr": "الطابق السفلي.",
+          "audio": "a-2ab4ad6de935"
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Connected at home",
+      "ids": [
+        "screen",
+        "wifi",
+        "phone"
+      ]
+    },
+    {
+      "title": "Find the right object",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "We call someone with a ___.",
+          "options": [
+            "screen",
+            "gate",
+            "phone"
+          ],
+          "answer": 2,
+          "hint": "Call → phone. A screen shows pictures."
+        }
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Meet the designer",
+      "ids": [
+        "architect",
+        "design"
+      ]
+    },
+    {
+      "type": "words",
+      "title": "Read a home plan",
+      "ids": [
+        "layout",
+        "materials",
+        "measurements"
+      ]
+    },
+    {
+      "title": "One home. Three different clues.",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-a.png\" alt=\"plan a\"></div><div><div class=\"panel\"><p><b>Layout</b> → where the rooms go</p><p><b>Measurements</b> → 8 m × 6 m</p><p><b>Materials</b> → wood, glass, brick</p></div></div></div>",
+      "ar": "التوزيع: أين الغرف؟ القياسات: ما الحجم؟ المواد: ممّ نبني؟"
+    },
+    {
+      "title": "Choose the clue",
+      "ar": "اختر ثم اشرح السبب. عند الخطأ استخدم المساعدة وحاول مجددًا.",
+      "questions": [
+        {
+          "id": "q2",
+          "prompt": "The architect needs to know how big the room is.",
+          "options": [
+            "measurements",
+            "materials",
+            "phone"
+          ],
+          "answer": 0,
+          "hint": "How big → measurements; where rooms go → layout."
+        }
+      ]
+    },
+    {
+      "type": "rounds",
+      "title": "Name it without the word",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Name this object.",
+          "image": "oven",
+          "model": "It is an oven.",
+          "modelAr": "إنه فرن.",
+          "audio": "a-9fb4af7da78c"
+        },
+        {
+          "prompt": "Name this object.",
+          "image": "screen",
+          "model": "It is a screen.",
+          "modelAr": "إنها شاشة.",
+          "audio": "a-4b88b5bd0c59"
+        },
+        {
+          "prompt": "Name the outside barrier.",
+          "image": "gate",
+          "model": "It is a gate.",
+          "modelAr": "إنها بوابة.",
+          "audio": "a-a2c96fe7402c"
+        }
+      ]
+    },
+    {
+      "title": "Fix the mixed labels",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/fridge.png\" alt=\"fridge\"></div><div><div class=\"panel\"><p>“This is an oven.”</p><h2>Is that right?</h2><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>No. This is a fridge.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-3a87f2a743e5\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">لا. هذه ثلاجة.</p></div></div></div></div></div>",
+      "ar": "صحح اسم الشيء، ثم أخفِ النموذج."
+    },
+    {
+      "type": "rounds",
+      "title": "Try a new clue",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "It cooks food. Name it.",
+          "image": "oven",
+          "model": "This is an oven.",
+          "modelAr": "فرن.",
+          "audio": "a-8f60bec5ba57"
+        },
+        {
+          "prompt": "It shows a movie. Name it.",
+          "image": "screen",
+          "model": "A screen.",
+          "modelAr": "شاشة.",
+          "audio": "a-73b367fa34d6"
+        }
+      ]
+    },
+    {
+      "title": "Guide me around your home",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-b.png\" alt=\"plan b\"></div><div><div class=\"panel\"><h2>Choose two rooms.</h2><p>Tell me what is in each room.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>There is a fridge in the kitchen. There is a screen in the living room.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-218f52beb77a\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">في المطبخ ثلاجة. في غرفة المعيشة شاشة.</p></div></div></div></div></div>",
+      "ar": "قل جملتين عن بيتك أو عن بيت من خيالك."
+    },
+    {
+      "title": "Write two labels",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/gate.png\" alt=\"gate\"></div><div><img class=\"scene\" src=\"assets/images/fridge.png\" alt=\"fridge\"></div></div>",
+      "ar": "اكتب اسم كل صورة على ورقتك. اعرضها على الكاميرا؛ صحح ثم أعد الكتابة دون نموذج."
+    },
+    {
+      "type": "rounds",
+      "title": "Show what you can do",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Name two things in a kitchen.",
+          "image": "oven",
+          "model": "A fridge and an oven.",
+          "modelAr": "ثلاجة وفرن.",
+          "audio": "a-4fb5aa3c78cf"
+        },
+        {
+          "prompt": "What tells us where the rooms are?",
+          "image": "layout",
+          "model": "The layout.",
+          "modelAr": "مخطط توزيع الغرف.",
+          "audio": "a-216609019bd0"
+        }
+      ]
+    },
+    {
+      "title": "Keep practicing",
+      "html": "<div class=\"two\"><div style=\"text-align:center\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l1-explore-a-home/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"max-width:100%;width:auto;height:auto;max-height:360px\"></a></div><div class=\"panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l1-explore-a-home/review/\" target=\"_blank\" rel=\"noopener\">Open your practice →</a></div></div>",
+      "ar": "المراجعة في صفحة واحدة: استمع وتحدث واقرأ واكتب."
+    }
+  ],
+  "reviewWords": [
+    "key",
+    "entrance",
+    "gate",
+    "basement",
+    "fridge",
+    "oven",
+    "screen",
+    "wifi",
+    "phone",
+    "architect",
+    "design",
+    "layout",
+    "materials",
+    "measurements"
+  ],
+  "words": [
+    {
+      "id": "key",
+      "word": "key",
+      "image": "key",
+      "alt": "key",
+      "ipa": "/kiː/",
+      "ar": "مفتاح",
+      "example": "I have the key.",
+      "exampleAr": "معي المفتاح."
+    },
+    {
+      "id": "entrance",
+      "word": "entrance",
+      "image": "entrance",
+      "alt": "entrance",
+      "ipa": "/ˈen.trəns/",
+      "ar": "مدخل",
+      "example": "This is the entrance.",
+      "exampleAr": "هذا هو المدخل."
+    },
+    {
+      "id": "gate",
+      "word": "gate",
+      "image": "gate",
+      "alt": "gate",
+      "ipa": "/ɡeɪt/",
+      "ar": "بوابة",
+      "example": "Open the gate.",
+      "exampleAr": "افتح البوابة."
+    },
+    {
+      "id": "basement",
+      "word": "basement",
+      "image": "basement",
+      "alt": "basement",
+      "ipa": "/ˈbeɪs.mənt/",
+      "ar": "طابق سفلي",
+      "example": "The basement is downstairs.",
+      "exampleAr": "الطابق السفلي في الأسفل."
+    },
+    {
+      "id": "phone",
+      "word": "phone",
+      "image": "phone",
+      "alt": "phone",
+      "ipa": "/foʊn/",
+      "ar": "هاتف",
+      "example": "I will use the phone.",
+      "exampleAr": "سأستخدم الهاتف."
+    },
+    {
+      "id": "screen",
+      "word": "screen",
+      "image": "screen",
+      "alt": "screen",
+      "ipa": "/skriːn/",
+      "ar": "شاشة",
+      "example": "There is a big screen.",
+      "exampleAr": "توجد شاشة كبيرة."
+    },
+    {
+      "id": "wifi",
+      "word": "Wi-Fi",
+      "image": "wifi",
+      "alt": "wifi",
+      "ipa": "/ˈwaɪ.faɪ/",
+      "ar": "واي فاي",
+      "example": "The Wi-Fi is on.",
+      "exampleAr": "الواي فاي يعمل."
+    },
+    {
+      "id": "oven",
+      "word": "oven",
+      "image": "oven",
+      "alt": "oven",
+      "ipa": "/ˈʌv.ən/",
+      "ar": "فرن",
+      "example": "The oven is in the kitchen.",
+      "exampleAr": "الفرن في المطبخ."
+    },
+    {
+      "id": "fridge",
+      "word": "fridge",
+      "image": "fridge",
+      "alt": "fridge",
+      "ipa": "/frɪdʒ/",
+      "ar": "ثلاجة",
+      "example": "The food is in the fridge.",
+      "exampleAr": "الطعام في الثلاجة."
+    },
+    {
+      "id": "architect",
+      "word": "architect",
+      "image": "architect",
+      "alt": "architect",
+      "ipa": "/ˈɑːr.kə.tekt/",
+      "ar": "مهندس معماري",
+      "example": "Architects design houses.",
+      "exampleAr": "المهندسون المعماريون يصممون المنازل."
+    },
+    {
+      "id": "design",
+      "word": "design",
+      "image": "design",
+      "alt": "design",
+      "ipa": "/dɪˈzaɪn/",
+      "ar": "تصميم",
+      "example": "I like this design.",
+      "exampleAr": "يعجبني هذا التصميم."
+    },
+    {
+      "id": "layout",
+      "word": "layout",
+      "image": "layout",
+      "alt": "layout",
+      "ipa": "/ˈleɪ.aʊt/",
+      "ar": "مخطط توزيع الغرف",
+      "example": "Look at the layout.",
+      "exampleAr": "انظر إلى مخطط توزيع الغرف."
+    },
+    {
+      "id": "materials",
+      "word": "materials",
+      "image": "materials",
+      "alt": "materials",
+      "ipa": "/məˈtɪr.i.əlz/",
+      "ar": "مواد البناء",
+      "example": "We need strong materials.",
+      "exampleAr": "نحتاج إلى مواد بناء قوية."
+    },
+    {
+      "id": "measurements",
+      "word": "measurements",
+      "image": "measurements",
+      "alt": "measurements",
+      "ipa": "/ˈmeʒ.ɚ.mənts/",
+      "ar": "قياسات",
+      "example": "Check the measurements.",
+      "exampleAr": "تحقق من القياسات."
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "q17",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "fridge",
+          "screen",
+          "oven"
+        ],
+        "answer": 2,
+        "hint": "Listen again: oven cooks food.",
+        "audio": "a-48831624599e",
+        "images": true
+      },
+      {
+        "id": "q18",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "key",
+          "gate",
+          "phone"
+        ],
+        "answer": 1,
+        "hint": "Gate: the outside barrier.",
+        "audio": "a-38d5949ad841",
+        "images": true
+      },
+      {
+        "id": "q19",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "screen",
+          "materials",
+          "layout"
+        ],
+        "answer": 2,
+        "hint": "Layout shows where the rooms go.",
+        "audio": "a-b2001fcfc677",
+        "images": true
+      },
+      {
+        "id": "q20",
+        "prompt": "The food stays cold in the ___.",
+        "options": [
+          "oven",
+          "basement",
+          "fridge"
+        ],
+        "answer": 2,
+        "hint": "A fridge keeps food cold."
+      },
+      {
+        "id": "q21",
+        "prompt": "The ___ tell us how big a room is.",
+        "options": [
+          "screens",
+          "measurements",
+          "materials"
+        ],
+        "answer": 1,
+        "hint": "Measurements give size. Materials say what we build with."
+      }
+    ],
+    "speaking": [
+      {
+        "id": "s1",
+        "prompt": "Name this object.",
+        "image": "key",
+        "model": "It is a key.",
+        "modelAr": "إنه مفتاح.",
+        "audio": "a-f09535d40c28",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s2",
+        "prompt": "What is this? Where is it?",
+        "image": "oven",
+        "model": "It is an oven. It is in the kitchen.",
+        "modelAr": "إنه فرن في المطبخ.",
+        "audio": "a-66df7d314d42",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s3",
+        "prompt": "Say what this drawing shows.",
+        "image": "layout",
+        "model": "It shows the layout.",
+        "modelAr": "يُظهر توزيع الغرف.",
+        "audio": "a-5bc38553e9aa",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      }
+    ],
+    "writing": [
+      {
+        "id": "w1",
+        "prompt": "Write three labels: gate, fridge and screen. Check spelling, then write one home sentence.",
+        "model": "There is a screen in my living room.",
+        "modelAr": "اكتب على الورق ثلاث كلمات وجملة عن البيت. راجع الإملاء.",
+        "ar": "اكتب على الورق ثلاث كلمات وجملة عن البيت. راجع الإملاء.",
+        "label": "I wrote and checked it on paper. · كتبت وراجعت على الورقة"
+      }
+    ],
+    "resourceHtml": ""
+  }
+}

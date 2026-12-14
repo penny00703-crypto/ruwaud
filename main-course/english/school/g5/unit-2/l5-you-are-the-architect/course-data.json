@@ -1,0 +1,326 @@
+{
+  "lesson": 14,
+  "unitLesson": 5,
+  "unit": 2,
+  "slug": "l5-you-are-the-architect",
+  "title": "You’re the Architect",
+  "type": "Speaking",
+  "source": "SB25,27–29 / PDF29,31–33; WB142–143. Pair tasks become teacher-student information gap; no external partner.",
+  "pages": [
+    {
+      "title": "جاهز؟",
+      "ar": "",
+      "html": "<div class=\"prep-grid\" dir=\"rtl\"><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"37\" y=\"14\" width=\"22\" height=\"40\" rx=\"11\" fill=\"#e6dce9\"/><path d=\"M27 43v4a21 21 0 0 0 42 0v-4M48 68v14M36 82h24M16 33l-5 9 5 9M80 33l5 9-5 9\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الصوت</h2><p lang=\"ar\" dir=\"rtl\">تسمعني؟ أسمعك؟</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"13\" y=\"27\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#e1ebe2\"/><path d=\"m61 39 22-11v40L61 57Z\"/><circle cx=\"37\" cy=\"48\" r=\"10\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الكاميرا</h2><p lang=\"ar\" dir=\"rtl\">لوّح بيدك</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 31a55 55 0 0 1 72 0M24 46a37 37 0 0 1 48 0M37 61a17 17 0 0 1 22 0\"/><circle cx=\"48\" cy=\"77\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">الاتصال</h2><p lang=\"ar\" dir=\"rtl\">صوت وصورة بلا تقطّع</p></div><div class=\"prep-card\"><div class=\"prep-icon\"><svg viewBox=\"0 0 96 96\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"19\" y=\"13\" width=\"47\" height=\"68\" rx=\"6\" fill=\"#f0e5d3\"/><path d=\"M30 29h23M30 41h16M30 53h12M59 70l-2-12 22-30 10 8-22 30Z\" fill=\"#fcfaf6\"/></svg></div><h2 lang=\"ar\" dir=\"rtl\">ورقة وقلم</h2><p lang=\"ar\" dir=\"rtl\">جهّزهما بجانبك</p></div></div><div class=\"prep-sound\"><span dir=\"ltr\">Hello! Can you hear me?</span><button data-audio=\"sound-check\">▶ Test the sound</button></div>"
+    },
+    {
+      "title": "You choose. I change the plan.",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-a.png\" alt=\"plan a\"></div><div><div class=\"panel\"><h2>You are the client.</h2><p>Tell me what you want in your room.</p></div></div></div>",
+      "ar": "أنت صاحب الغرفة. معلّمك يعدّل التصميم حسب كلامك."
+    },
+    {
+      "type": "words",
+      "title": "Add three useful things",
+      "ids": [
+        "shelf",
+        "cushion",
+        "front-yard"
+      ]
+    },
+    {
+      "title": "Change your mind politely",
+      "html": "<div class=\"panel\"><div class=\"audio-line\"><p>Actually, I want a shelf instead.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-e53cbb6f7dba\">▶</button></div><div class=\"audio-line\"><p>Is there anything else?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-c692f7ad4b9b\">▶</button></div><div class=\"audio-line\"><p>See you later.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-e241648df820\">▶</button></div></div>",
+      "ar": "actually: في الحقيقة؛ instead: بدلًا من ذلك؛ else: آخر؛ later: لاحقًا."
+    },
+    {
+      "title": "Hear a short design talk",
+      "html": "<div class=\"panel\"><div class=\"audio-line\"><p>Are you going to change the window?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-52a7c227ebc5\">▶</button></div><div class=\"audio-line\"><p>Yes, I am. I want one big window.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-a644900ca807\">▶</button></div><div class=\"audio-line\"><p>The corner is empty. I will put a cushion there.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-9b5ffa88d9f3\">▶</button></div></div>",
+      "ar": "خطة سابقة ثم قرار جديد. بدّل الدور مع معلّمك."
+    },
+    {
+      "title": "Say how long it takes",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan.png\" alt=\"plan\"></div><div><div class=\"panel\"><div class=\"audio-line\"><p>It will take two hours.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-525f4b22af34\">▶</button></div><div class=\"audio-line\"><p>See you later.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-e241648df820\">▶</button></div></div></div></div>",
+      "ar": "تعني take هنا استغراق الوقت. قل المدة المتوقعة، ثم ودّع معلّمك."
+    },
+    {
+      "type": "rounds",
+      "title": "Ask your architect",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "Ask about the planned changes.",
+          "image": "plan-a",
+          "model": "What are you going to change?",
+          "modelAr": "ما الذي ستغيّره؟",
+          "audio": "a-cf7400fe8093"
+        },
+        {
+          "prompt": "Ask about materials.",
+          "image": "materials",
+          "model": "What materials will you use?",
+          "modelAr": "ما المواد التي ستستخدمها؟",
+          "audio": "a-ec368d4ba0fc"
+        }
+      ]
+    },
+    {
+      "title": "Tell me where things go",
+      "html": "<div class=\"design-board\" data-design-board></div>",
+      "ar": "اختر عنصرًا بالكلام وحدد مكانه. معلّمك يضعه بعد سماعك."
+    },
+    {
+      "title": "Check my design",
+      "html": "<div class=\"panel\"><h2>Look at the plan we made.</h2><p>Tell me one correct choice and one change.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>The shelf is on the left. Move the cushion to the right, please.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-425f1e0cbbfd\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">الرف على اليسار. انقل الوسادة إلى اليمين من فضلك.</p></div></div></div>",
+      "ar": "لا تكتفِ بنعم أو لا؛ قل المكان المطلوب."
+    },
+    {
+      "title": "A new request arrives",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/empty.png\" alt=\"empty\"></div><div><div class=\"panel\"><h2>The room needs a quiet reading corner.</h2><p>Decide what you will add.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>I will add a cushion and a shelf.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-9c7a4f8eb1c9\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">سأضيف وسادة ورفًا.</p></div></div></div></div></div>",
+      "ar": "احتياج جديد: مكان هادئ للقراءة. اتخذ قرارًا الآن."
+    },
+    {
+      "type": "rounds",
+      "title": "Correct and try again",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "“She are going to add a shelf.” Fix it.",
+          "image": "shelf",
+          "model": "She is going to add a shelf.",
+          "modelAr": "هي ستضيف رفًا.",
+          "audio": "a-48541bf7c814"
+        },
+        {
+          "prompt": "Now say your own planned change.",
+          "image": "plan",
+          "model": "I am going to add a shelf.",
+          "modelAr": "سأضيف رفًا.",
+          "audio": "a-4ca00beba62d"
+        }
+      ]
+    },
+    {
+      "title": "Swap roles",
+      "html": "<div class=\"two\"><div><img class=\"scene\" src=\"assets/images/plan-b.png\" alt=\"plan b\"></div><div><div class=\"panel\"><h2>You are the architect.</h2><p>Ask me two questions. Listen to my answers.</p><div class=\"support\"><button data-help>Need a model?</button><div class=\"help\" hidden><div class=\"audio-line\"><p>What are you going to change? What materials will you use?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-4f0b0c4c5fc4\">▶</button></div><p lang=\"ar\" dir=\"rtl\" class=\"ar\">اسأل عن التغيير والمواد.</p></div></div></div></div></div>",
+      "ar": "أنت المهندس الآن. لا تقرأ إجابتي مسبقًا؛ اسألني وانتظر ردي."
+    },
+    {
+      "title": "Explain the revised plan",
+      "html": "<div class=\"design-board\" data-design-board></div>",
+      "ar": "صف الخطة السابقة ثم التغيير الجديد. استخدم going to وwill."
+    },
+    {
+      "type": "rounds",
+      "title": "Say it another way",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "You no longer want a screen. Choose something instead.",
+          "image": "shelf",
+          "model": "Actually, I want a shelf instead.",
+          "modelAr": "في الحقيقة، أريد رفًا بدلًا من ذلك.",
+          "audio": "a-e53cbb6f7dba"
+        },
+        {
+          "prompt": "Ask whether I need one more thing.",
+          "image": "plan-b",
+          "model": "Is there anything else?",
+          "modelAr": "هل هناك شيء آخر؟",
+          "audio": "a-c692f7ad4b9b"
+        }
+      ]
+    },
+    {
+      "title": "Write a note for the architect",
+      "html": "<div class=\"panel\"><p>One planned change.</p><p>One new decision.</p><p>One thing you will not add.</p></div>",
+      "ar": "اكتب ملاحظة قصيرة ثم اقرأها للمعلّم. صحح أي قرار غير واضح."
+    },
+    {
+      "title": "Give your final room tour",
+      "html": "<div class=\"design-board\" data-design-board></div>",
+      "ar": "قدّم الخطة في ثلاث جمل. أجب عن سؤال جديد من معلّمك دون قراءة نموذج."
+    },
+    {
+      "type": "rounds",
+      "title": "One last question",
+      "ar": "قل إجابتك أولًا. افتح النموذج عند الحاجة، ثم أخفه وحاول مجددًا.",
+      "rounds": [
+        {
+          "prompt": "What are you going to change? Why?",
+          "image": "plan-a",
+          "model": "I am going to add a shelf because I need space for books.",
+          "modelAr": "سأضيف رفًا لأنني أحتاج مكانًا للكتب.",
+          "audio": "a-d39c02ea0274"
+        }
+      ]
+    },
+    {
+      "title": "Keep practicing",
+      "html": "<div class=\"two\"><div style=\"text-align:center\"><a href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l5-you-are-the-architect/review/\" target=\"_blank\" rel=\"noopener\"><img src=\"assets/review-qr.png\" alt=\"Scan to open this lesson’s homework\" style=\"max-width:100%;width:auto;height:auto;max-height:360px\"></a></div><div class=\"panel\"><h2>Listen · Speak · Read · Write</h2><p class=\"ar\" lang=\"ar\" dir=\"rtl\">امسح الرمز أو افتح الرابط لمراجعة هذا الدرس.</p><a class=\"button primary\" href=\"https://penny00703-crypto.github.io/ruwaud/main-course/english/school/g5/unit-2/l5-you-are-the-architect/review/\" target=\"_blank\" rel=\"noopener\">Open your practice →</a></div></div>",
+      "ar": "المراجعة في صفحة واحدة: استمع وتحدث واقرأ واكتب."
+    }
+  ],
+  "reviewWords": [
+    "shelf",
+    "cushion",
+    "front-yard",
+    "materials",
+    "layout"
+  ],
+  "words": [
+    {
+      "id": "layout",
+      "word": "layout",
+      "image": "layout",
+      "alt": "layout",
+      "ipa": "/ˈleɪ.aʊt/",
+      "ar": "مخطط توزيع الغرف",
+      "example": "Look at the layout.",
+      "exampleAr": "انظر إلى مخطط توزيع الغرف."
+    },
+    {
+      "id": "materials",
+      "word": "materials",
+      "image": "materials",
+      "alt": "materials",
+      "ipa": "/məˈtɪr.i.əlz/",
+      "ar": "مواد البناء",
+      "example": "We need strong materials.",
+      "exampleAr": "نحتاج إلى مواد بناء قوية."
+    },
+    {
+      "id": "shelf",
+      "word": "shelf",
+      "image": "shelf",
+      "alt": "shelf",
+      "ipa": "/ʃelf/",
+      "ar": "رف",
+      "example": "Put the books on the shelf.",
+      "exampleAr": "ضع الكتب على الرف."
+    },
+    {
+      "id": "cushion",
+      "word": "cushion",
+      "image": "cushion",
+      "alt": "cushion",
+      "ipa": "/ˈkʊʃ.ən/",
+      "ar": "وسادة",
+      "example": "This cushion is soft.",
+      "exampleAr": "هذه الوسادة ناعمة."
+    },
+    {
+      "id": "front-yard",
+      "word": "front yard",
+      "image": "front-yard",
+      "alt": "front yard",
+      "ipa": "/ˌfrʌnt ˈjɑːrd/",
+      "ar": "فناء أمامي",
+      "example": "We play in the front yard.",
+      "exampleAr": "نلعب في الفناء الأمامي."
+    }
+  ],
+  "reviewTasks": {
+    "objective": [
+      {
+        "id": "q37",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "screen",
+          "shelf",
+          "cushion"
+        ],
+        "answer": 1,
+        "hint": "What does the speaker choose instead?",
+        "audio": "a-e53cbb6f7dba",
+        "images": true
+      },
+      {
+        "id": "q38",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "gate",
+          "cushion",
+          "fridge"
+        ],
+        "answer": 1,
+        "hint": "Which item is in the new plan?",
+        "audio": "a-4162f49c82f8",
+        "images": true
+      },
+      {
+        "id": "q39",
+        "prompt": "Listen. Choose the picture.",
+        "options": [
+          "basement",
+          "front-yard",
+          "screen"
+        ],
+        "answer": 1,
+        "hint": "Choose the outside space.",
+        "audio": "a-e7baeb4ebaad",
+        "images": true
+      },
+      {
+        "id": "q40",
+        "prompt": "You changed your mind. Which sentence is useful?",
+        "options": [
+          "Actually, I want a shelf instead.",
+          "Shelf yesterday.",
+          "I wants shelf."
+        ],
+        "answer": 0,
+        "hint": "Actually / instead signal a changed choice."
+      },
+      {
+        "id": "q41",
+        "prompt": "Ask about a previous arrangement.",
+        "options": [
+          "Will to you change?",
+          "Are you going to change the window?",
+          "You change yesterday?"
+        ],
+        "answer": 1,
+        "hint": "Question: Are you going to + base verb?"
+      }
+    ],
+    "speaking": [
+      {
+        "id": "s1",
+        "prompt": "Ask the architect about materials.",
+        "image": "materials",
+        "model": "What materials will you use?",
+        "modelAr": "ما المواد التي ستستخدمها؟",
+        "audio": "a-ec368d4ba0fc",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s2",
+        "prompt": "Tell the architect where to put the shelf.",
+        "image": "corner",
+        "model": "Put the shelf in the corner, please.",
+        "modelAr": "ضع الرف في الزاوية من فضلك.",
+        "audio": "a-8f004c73949f",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      },
+      {
+        "id": "s3",
+        "prompt": "Change your choice politely.",
+        "image": "cushion",
+        "model": "Actually, I want a cushion instead.",
+        "modelAr": "في الحقيقة، أريد وسادة بدلًا من ذلك.",
+        "audio": "a-95ca9f8c2550",
+        "ar": "قل إجابتك أولًا. استخدم النموذج عند الحاجة ثم أخفه وحاول مجددًا."
+      }
+    ],
+    "writing": [
+      {
+        "id": "w1",
+        "prompt": "Write a short note: one planned change and one thing you want instead.",
+        "model": "I am going to change my room. Actually, I want a shelf instead of a screen.",
+        "modelAr": "اكتب ملاحظة قصيرة للمهندس وراجع وضوح الاختيارات.",
+        "ar": "اكتب ملاحظة قصيرة للمهندس وراجع وضوح الاختيارات.",
+        "label": "I wrote and checked it on paper. · كتبت وراجعت على الورقة"
+      }
+    ],
+    "resourceHtml": "<article class=\"resource lesson-reference\"><h3>Hear a short design talk</h3><div class=\"panel\"><div class=\"audio-line\"><p>Are you going to change the window?</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-52a7c227ebc5\">▶</button></div><div class=\"audio-line\"><p>Yes, I am. I want one big window.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-a644900ca807\">▶</button></div><div class=\"audio-line\"><p>The corner is empty. I will put a cushion there.</p><button class=\"audio-icon\" aria-label=\"Play sentence\" data-audio=\"a-9b5ffa88d9f3\">▶</button></div></div></article>"
+  }
+}
