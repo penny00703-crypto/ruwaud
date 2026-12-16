@@ -1,5 +1,5 @@
-# Qiyas STEP 模拟练习册
+# Qiyas STEP Practice Tests
 
-[学生版 PDF](../qiyas-mock-student.pdf)
+[Student PDF](../qiyas-mock-student.pdf)
 
-[教师答案 PDF](../qiyas-mock-teacher.pdf)
+[Teacher Answer Key PDF](../qiyas-mock-teacher.pdf)
